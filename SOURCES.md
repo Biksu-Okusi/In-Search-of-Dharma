@@ -123,8 +123,8 @@ A note's `[S#]` line points here via `[src:<key>]`. No `[S#]` may point at a `st
 - medium: text
 - cite: BR Ambedkar, *Annihilation of Caste* (undelivered presidential address to the Jat-Pat-Todak Mandal, Lahore, 1936; 3rd ed. 1944), annotated edition ed. Frances W Pritchett (Columbia University, 2004)
 - kb: `Ambedkar_Annihilation-of-Caste_annotated-2004.md`
-- verified: file (prologue with the 12 December 1935 Sant Ram letter at seg 0; section headings and paragraph numbers of the annotated edition; Chaturvarnya sections at segs 45–49, Manu at seg 52, Shastras at seg 61)
-- note: The tradition-internal reformer's case against caste on grounds of practicability, harm and coercion — the counter to Dumont.
+- verified: file (prologue with the 12 December 1935 Sant Ram letter at seg 0; section headings and paragraph numbers of the annotated edition; Chaturvarnya sections at segs 45–49, Manu at seg 52, Shastras at seg 61; Appendix I, Gandhi's *Harijan* reply with Sant Ram's letter, at segs 79–86; Ambedkar's "A Reply to the Mahatma" from seg 86, read to seg 88)
+- note: The tradition-internal reformer's case against caste on grounds of practicability, harm and coercion — the counter to Dumont. The file also holds the corpus's one direct Hindu reply to Ambedkar: Gandhi's *Harijan* articles of July–August 1936 (scripture tested by reason and the saints; caste not religion; varna as duties; judge a religion by its best), Sant Ram's letter siding with Ambedkar on varna, and Ambedkar's rejoinder. ▲ Framing caution: Gandhi's side is reproduced inside the opponent's book, with the opponent replying last; it is a reformer's reply, not an orthodox one. Cited in 7.3 [S31] and 7.7 [S29].
 
 ### ambedkar-1957-the-buddha-and-his-dhamma
 - status: usable
