@@ -126,6 +126,14 @@ A note's `[S#]` line points here via `[src:<key>]`. No `[S#]` may point at a `st
 - verified: file (prologue with the 12 December 1935 Sant Ram letter at seg 0; section headings and paragraph numbers of the annotated edition; Chaturvarnya sections at segs 45–49, Manu at seg 52, Shastras at seg 61)
 - note: The tradition-internal reformer's case against caste on grounds of practicability, harm and coercion — the counter to Dumont.
 
+### ambedkar-1957-the-buddha-and-his-dhamma
+- status: usable
+- medium: text
+- cite: BR Ambedkar, *The Buddha and His Dhamma* (completed 1956; Bombay: Siddharth College Publications, 1957, posthumous), Columbia University electronic edition ed. Frances W Pritchett, from *Dr. Babasaheb Ambedkar: Writings and Speeches* vol. 11 (Bombay: Education Department, Government of Maharashtra, 1992)
+- kb: `B-R-Ambedkar_The-Buddha-and-His-Dhamma_1957.md`
+- verified: file (provenance header and Unpublished Preface at seg 4; Book I.VII at segs 90–91; karma as moral order at segs 189–192; Book III.IV §8 and the Kalama passage at segs 217–219; Book IV.I at segs 246–253; karma, rebirth and transmigration at segs 258–272; succession at seg 415)
+- note: The design document of Navayāna: a restatement of the Buddha's teaching that keeps karma and rebirth but redefines them, rejects past karma as Brahminic interpolation, and calls itself "a compilation and assembly plant". Partisan on Hindu doctrine. Some canonical passages are expanded in the retelling (the Kalama "infallible" exchange is absent from Soma's AN 3.65), so it is quoted as Ambedkar, never as the Pāli.
+
 ### analayo-2016-foundation-history-of-the-nuns-order
 - status: usable
 - medium: text
