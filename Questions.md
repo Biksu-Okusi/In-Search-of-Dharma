@@ -2,7 +2,7 @@
 
 This is the **master registry** and **status dashboard** for the DD research project. Each question has a stable ID (`category.question`), maps to exactly one research note (`N-<category>/<id>-<slug>.md`), and moves through the status vocabulary `todo` → `in-progress` → `review` → `done`. The per-question workflow is in [`METHODOLOGY.md`](METHODOLOGY.md); the note structure is [`1-foundational/_template.md`](1-foundational/_template.md).
 
-32 core questions (4 per category), plus extension notes where a topic merits its own cited note (e.g. `4.5`). Fifty-five notes in all (1.5, 6.6 and 7.8 added 2026-10-18 for the second edition; the published book treats aesthetics, sexuality and tribalism only in passing).
+32 core questions (4 per category), plus extension notes where a topic merits its own cited note (e.g. `4.5`). Fifty-six notes in all (1.5, 6.6 and 7.8 added 2026-10-18 for the second edition; the published book treats aesthetics, sexuality and tribalism only in passing. 2.6 added 2026-12-14; the published book does not use the term).
 
 ## Status dashboard
 
@@ -18,6 +18,7 @@ This is the **master registry** and **status dashboard** for the DD research pro
 | 2.3 | Pre-Axial / Pre-literate Ethics         | done      | [2-historical/2.3-pre-axial-ethics.md](2-historical/2.3-pre-axial-ethics.md) |
 | 2.4 | Transmission & Institutionalisation     | done      | [2-historical/2.4-transmission-institutionalization.md](2-historical/2.4-transmission-institutionalization.md) |
 | 2.5 | The Life-Cycle of a Dharma              | done      | [2-historical/2.5-lifecycle-of-a-dharma.md](2-historical/2.5-lifecycle-of-a-dharma.md) |
+| 2.6 | Dharmarāja: The King under Dharma       | review    | [2-historical/2.6-dharmaraja.md](2-historical/2.6-dharmaraja.md) |
 | 3.1 | Tension Resolution                      | done      | [3-philosophical/3.1-tension-resolution.md](3-philosophical/3.1-tension-resolution.md) |
 | 3.2 | Metacognitive Function                  | done      | [3-philosophical/3.2-metacognitive-function.md](3-philosophical/3.2-metacognitive-function.md) |
 | 3.3 | The Grounding Problem                   | done      | [3-philosophical/3.3-grounding-problem.md](3-philosophical/3.3-grounding-problem.md) |
@@ -112,6 +113,10 @@ How did dharmas spread, ossify, and get carried across generations — by priest
 
 How does a dharma form, change, and end over time — is it carved from an existing culture, does it carry that culture's "grain", and does it then die out, season into a movement, or harden into a religion that becomes fresh material for the next dharma?
 *(Extension note under 2.4 — a life-cycle model of dharma-formation that synthesises the project's "wood-carver" parable; sibling to 2.4 Transmission & Institutionalisation.)*
+
+### 2.6 Dharmarāja: The King under Dharma
+
+*Dharmarāja* ("king of dharma", "king by dharma") is a title that one family of traditions gave to four different bearers: the judge of the dead, an epic hero, the Buddha, and the righteous human king. What does the title claim about who rules, the king or the dharma? Where has it bound power, where has it only blessed it, and where has it armed the people who wanted to replace it? And what do the two tests of [`the-better-ones.md`](the-better-ones.md) make of a norm that is set above the ruler but out of the reach of the ruled? *(Added 2026-12-14. Extension note: the history of one title, read as the specimen case for 7.3 Dharma & Power. The term is studied as one tradition-family's name for a recurring claim, not as a word-history.)*
 
 ---
 

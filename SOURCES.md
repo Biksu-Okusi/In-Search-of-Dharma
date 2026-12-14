@@ -1302,6 +1302,14 @@ A note's `[S#]` line points here via `[src:<key>]`. No `[S#]` may point at a `st
 - verified: file (header with venue, date and URL; "A small collection of individuals control the frontier AI models in use by billions" at seg 4)
 - note: Names the field; the agenda's questions (which values, whose, selected how, contested how) are this project's questions about any dharma.
 
+### fremantle-2001-luminous-emptiness
+- status: usable
+- medium: text
+- cite: Francesca Fremantle, *Luminous Emptiness: Understanding the Tibetan Book of the Dead* (Boston: Shambhala, 2001)
+- kb: `Francesca-Fremantle_Luminous-emptiness_understanding-the-Tibetan-book-of-the-dead.md`
+- verified: file (YAML header with author and year at seg 0; Shambhala acknowledgements in the front matter; place of publication not in file)
+- note: Commentary on the *Bar do thos grol* by Trungpa's co-translator. "Dharmaraja, the Dharma King, another name for Yama" at :180 and :336; the judge as "the voice of our true conscience" at :415. Cited by DD note 2.6.
+
 ### frey-osborne-2013-the-future-of-employment
 - status: usable
 - medium: text
@@ -1717,6 +1725,14 @@ A note's `[S#]` line points here via `[src:<key>]`. No `[S#]` may point at a `st
 - kb: `SEP_African-Ethics.md`
 - verified: file (SEP masthead and "First published Thu Sep 9, 2010" at seg 0; section headings §8 "Social, Not Individualistic, Ethics" and §9 "The Ethics of Duty, Not of Rights" at segs 0, 30–31; the Menkiti block quotation at seg 10)
 - note: Gyekye's own survey entry — character, moral personhood (Akan *onnye onipa*), humanistic foundations, the common good, social-not-individualistic ethics; the primary for the "duty, not rights" framing.
+
+### gyurme-dorje-2005-tibetan-book-of-the-dead
+- status: usable
+- medium: text
+- cite: *The Tibetan Book of the Dead: First Complete Translation*, composed by Padmasambhava, revealed by Karma Lingpa, trans. Gyurme Dorje, ed. Graham Coleman with Thupten Jinpa (London: Penguin Classics, 2005)
+- kb: `The-Tibetan-Book-of-the-Dead.md`
+- verified: file (YAML header with translator, editors and year at seg 0; Penguin Classics half-title and contributor notes follow; subtitle and treasure-revealer not checked against the title page)
+- note: The primary text for Yama Dharmarāja as judge of the dead: "Yama Dharmaraja, sage of the hell beings" at :84; the pebbles and "the mirror of past actions" at :295; the masked-drama judgement scene at :344; the Tibetan *gshin-rje chos-kyi rgyal-po* in the table at :418. Cited by DD note 2.6.
 
 ### hadot-1995-philosophy-as-a-way-of-life
 - status: usable
@@ -3151,7 +3167,7 @@ Also: existing entry `curry-mullins-whitehouse-2019-seven-moral-rules` should ad
 - cite: Caroline AF Rhys Davids (trans.), *Psalms of the Early Buddhists, I: Psalms of the Sisters* (Pali Text Society Translation Series 1; London: Henry Frowde/OUP, 1909)
 - kb: `RhysDavids_Psalms-of-the-Early-Buddhists-Psalms-of-the-Sisters_1909.md`
 - verified: file (OCR provenance header, pages 1–742; introduction contents at seg 0; Muttā's verse at seg 45; Sumaṅgala's mother at seg 53)
-- note: ▲ Full tesseract scan with heavy garble ("Am Tin freedom" for "Am I in freedom") — a pointer to the Therīgāthā, not a quotable string; verify verses against the PTS printing. Introduction carries her 23 vs 13 per cent emancipation-theme count.
+- note: ▲ Full tesseract scan with heavy garble ("Am Tin freedom" for "Am I in freedom") — a pointer to the Therīgāthā, not a quotable string; verify verses against the PTS printing. Introduction carries her 23 vs 13 per cent emancipation-theme count. ▲ The file also contains the companion volume, *Psalms of the Brethren*: a "PSALMS OF THE BRETHREN" running head at :197 and Sela's verses 822–828 ("King of the Norm") at :536–537, cited by DD note 2.6.
 
 ### riesebrodt-2010-promise-of-salvation
 - status: usable
