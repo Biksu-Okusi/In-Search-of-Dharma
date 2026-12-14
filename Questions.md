@@ -18,7 +18,7 @@ This is the **master registry** and **status dashboard** for the DD research pro
 | 2.3 | Pre-Axial / Pre-literate Ethics         | done      | [2-historical/2.3-pre-axial-ethics.md](2-historical/2.3-pre-axial-ethics.md) |
 | 2.4 | Transmission & Institutionalisation     | done      | [2-historical/2.4-transmission-institutionalization.md](2-historical/2.4-transmission-institutionalization.md) |
 | 2.5 | The Life-Cycle of a Dharma              | done      | [2-historical/2.5-lifecycle-of-a-dharma.md](2-historical/2.5-lifecycle-of-a-dharma.md) |
-| 2.6 | Dharmarāja: The King under Dharma       | review    | [2-historical/2.6-dharmaraja.md](2-historical/2.6-dharmaraja.md) |
+| 2.6 | Dharmarāja: The King under Dharma       | done      | [2-historical/2.6-dharmaraja.md](2-historical/2.6-dharmaraja.md) |
 | 3.1 | Tension Resolution                      | done      | [3-philosophical/3.1-tension-resolution.md](3-philosophical/3.1-tension-resolution.md) |
 | 3.2 | Metacognitive Function                  | done      | [3-philosophical/3.2-metacognitive-function.md](3-philosophical/3.2-metacognitive-function.md) |
 | 3.3 | The Grounding Problem                   | done      | [3-philosophical/3.3-grounding-problem.md](3-philosophical/3.3-grounding-problem.md) |
