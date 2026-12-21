@@ -13,7 +13,7 @@ audio:
 
 This concludes the reading of In search of dharma: what holds a life, a people, a world together? By Biksu Okusi.
 
-The book was narrated by an AI voice.
+The book was narrated by Charon, an AI voice.
 
 This unabridged recording was published by Tuwhiri.
 

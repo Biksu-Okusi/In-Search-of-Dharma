@@ -3,7 +3,8 @@
 
 Reads the thirteen tracks of Tuwhiri's edition (the ten published Part
 narrations, as served from garydean.id/audio, and the opening, appendix and
-closing tracks that ./mk-audio-tuwhiri.sh narrates into audio-tuwhiri/tracks/)
+closing tracks that ./mk-audio-tuwhiri.sh narrates into audio-tuwhiri/tracks/),
+plus the opening credits this edition alone carries (see OPENING_CREDITS),
 and writes one file per track to audio-tuwhiri/authors-republic/, meeting
 Author's Republic's (ACX-equivalent) audio requirements:
 
@@ -15,9 +16,11 @@ Author's Republic's (ACX-equivalent) audio requirements:
     room for the overshoot MP3 encoding adds)
   - 1-5 s of silence at each end: room tone trimmed to 2.0 s, editing
     clicks cut away, short ends padded with silence
-  - opening and closing credits as separate files, plus a retail sample
+  - opening and closing credits as separate files, plus a retail sample;
+    both credits name the voice, to match the narrator field
   - the dedication in a track of its own: Tuwhiri's opening track reads it
-    after the credits, so that track is cut in two at the pause between them
+    after the credits, so it is cut out at the pause between them, and the
+    opening credits come from a recording of their own
 
 The sources are the existing 24 kHz, ~32 kbps narrations; the 192 kbps
 encode meets the format requirement but adds no fidelity. Adapted from
@@ -89,6 +92,14 @@ class Cuts(NamedTuple):
 # 00_Tuwhiri-Presents.mp3 runs from 13.56 to 15.32 s; the dedication follows.
 # Author's Republic wants the dedication as a track of its own.
 DEDICATION_CUT = 14.44
+# Author's Republic lists the narrator as "AI Voice <name>", and the credits
+# must match, so both name the voice: "narrated by Charon, an AI voice" (Gary,
+# 2026-12-21). The opening credits are therefore their own recording,
+# audio-tuwhiri/00-opening-credits.md, narrated by hand:
+#   gentts -T -O audio-tuwhiri/tracks -- audio-tuwhiri/00-opening-credits.md
+# The dedication is still cut from 00_Tuwhiri-Presents.mp3, the take Tuwhiri's
+# own edition carries, and that edition keeps its unnamed credits.
+OPENING_CREDITS = TUWHIRI / '00_Opening-Credits.mp3'
 # The Preface and Coda openings carry the free edition's numbering ("In search
 # of dharma. Zero. Preface", audio subtitle "0: Preface"; "Nine. Coda").
 # Author's Republic wants each opening to match the book's heading, so the
@@ -97,8 +108,7 @@ DEDICATION_CUT = 14.44
 # leaves about 1.8 s between the title and the section name.
 OPENING = TUWHIRI / '00_Tuwhiri-Presents.mp3'
 TRACKS = [
-  (OPENING, '00_Opening-credits', 'Opening credits',
-   Cuts(34.560, ((0.0, DEDICATION_CUT),))),
+  (OPENING_CREDITS, '00_Opening-credits', 'Opening credits', None),
   (OPENING, '01_Dedication', 'Dedication',
    Cuts(34.560, ((DEDICATION_CUT, None),))),
   (PARTS / '0-in-search-of-dharma.mp3', '02_Preface', part_title(0),
