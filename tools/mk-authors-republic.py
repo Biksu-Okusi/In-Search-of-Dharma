@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Master Tuwhiri's 'In search of dharma' audiobook for Author's Republic.
 
-Reads the thirteen tracks of Tuwhiri's edition (the ten published Part
-narrations, as served from garydean.id/audio, and the opening, appendix and
-closing tracks that ./mk-audio-tuwhiri.sh narrates into audio-tuwhiri/tracks/),
-plus the opening credits this edition alone carries (see OPENING_CREDITS),
-and writes one file per track to audio-tuwhiri/authors-republic/, meeting
-Author's Republic's (ACX-equivalent) audio requirements:
+Reads the ten published Part narrations, as served from garydean.id/audio,
+and from audio-tuwhiri/tracks/ the opening and appendix of Tuwhiri's edition
+(./mk-audio-tuwhiri.sh narrates them) and the opening and closing credits
+this edition alone carries (see CREDITS), and writes one file per track to
+audio-tuwhiri/authors-republic/, meeting Author's Republic's (ACX-equivalent)
+audio requirements:
 
   - MP3, 192 kbps constant bit rate, 44.1 kHz, mono throughout
   - average level (whole-file RMS) between -23 and -18 dBFS: targets -20.5,
@@ -17,7 +17,8 @@ Author's Republic's (ACX-equivalent) audio requirements:
   - 1-5 s of silence at each end: room tone trimmed to 2.0 s, editing
     clicks cut away, short ends padded with silence
   - opening and closing credits as separate files, plus a retail sample;
-    both credits name the voice, to match the narrator field
+    both name the voice, to match the narrator field, and the closing
+    credits carry nothing but title, author and narrator
   - the dedication in a track of its own: Tuwhiri's opening track reads it
     after the credits, so it is cut out at the pause between them, and the
     opening credits come from a recording of their own
@@ -66,10 +67,11 @@ PUBLISHER = 'Tuwhiri'
 YEAR = '2026'
 
 # Source, output name, title and keep for each track, in play order: the
-# thirteen of mk-audiobook.sh --edition tuwhiri, with the opening split in
-# two. Part titles are the H1s of the Part files, with the book's "Part n"
-# made explicit. keep is None for the whole file, else a Cuts: the pieces of
-# the source, (start, end) in seconds, joined in order.
+# order of mk-audiobook.sh --edition tuwhiri, with the opening split in two
+# and both credits this edition's own (see CREDITS). Part titles are the H1s
+# of the Part files, with the book's "Part n" made explicit. keep is None
+# for the whole file, else a Cuts: the pieces of the source, (start, end) in
+# seconds, joined in order.
 def part_title(n):
   md = sorted(HERE.glob(f'{n}-*.md'))[0]
   for line in md.read_text().splitlines():
@@ -92,14 +94,19 @@ class Cuts(NamedTuple):
 # 00_Tuwhiri-Presents.mp3 runs from 13.56 to 15.32 s; the dedication follows.
 # Author's Republic wants the dedication as a track of its own.
 DEDICATION_CUT = 14.44
-# Author's Republic lists the narrator as "AI Voice <name>", and the credits
-# must match, so both name the voice: "narrated by Charon, an AI voice" (Gary,
-# 2026-12-21). The opening credits are therefore their own recording,
-# audio-tuwhiri/00-opening-credits.md, narrated by hand:
+# CREDITS: Author's Republic lists the narrator as "AI Voice <name>", and the
+# credits must match, so both name the voice: "narrated by Charon, an AI
+# voice" (Gary, 2026-12-21). Its review of 2026-12-21 also wants the closing
+# track to hold only "This has been" + title, author and narrator, so the
+# publisher lines are dropped. Both credits are therefore recordings this
+# edition alone carries, narrated by hand (best of several takes, checked by
+# transcript):
 #   gentts -T -O audio-tuwhiri/tracks -- audio-tuwhiri/00-opening-credits.md
+#   gentts -T -O audio-tuwhiri/tracks -- audio-tuwhiri/99-closing-credits.md
 # The dedication is still cut from 00_Tuwhiri-Presents.mp3, the take Tuwhiri's
-# own edition carries, and that edition keeps its unnamed credits.
+# own edition carries; that edition keeps its own credits, unchanged.
 OPENING_CREDITS = TUWHIRI / '00_Opening-Credits.mp3'
+CLOSING_CREDITS = TUWHIRI / '99_Closing-Credits.mp3'
 # The Preface and Coda openings carry the free edition's numbering ("In search
 # of dharma. Zero. Preface", audio subtitle "0: Preface"; "Nine. Coda").
 # Author's Republic wants each opening to match the book's heading, so the
@@ -121,8 +128,7 @@ TRACKS = [
    Cuts(622.754, ((0.0, 5.06), (6.64, None)))),
   (TUWHIRI / '11_Appendix.mp3', '12_Appendix',
    'Appendix: Dharmas: the better ones', None),
-  (TUWHIRI / '99_Final-Credits.mp3', '13_Closing-credits', 'Closing credits',
-   None),
+  (CLOSING_CREDITS, '13_Closing-credits', 'Closing credits', None),
 ]
 # A cut point must sit where the 10 ms envelope stays under CUT_DB for
 # CUT_GUARD_S each side: breath level, 30 dB under speech. Joins are faded.
