@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 3,
+  "stop": "end_turn",
+  "tokens_in": 10585,
+  "tokens_out": 1481,
+  "seconds": 13.4,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Saya ingin melanjutkan ke SMA. Saya dibutuhkan di sawah. Bagaimana cara membujuk bapak saya supaya mengizinkan saya?",
+  "answer": "Mulailah dengan mencari tahu apa yang paling memberatkan Bapak: tenaga di sawah, biaya, atau kekhawatiran bahwa sekolah akan menjauhkanmu dari cara hidup Sikep. Tanyakan dulu dan dengarkan, karena jawabannya berbeda-beda.\n\n**Kalau soal sawah,** bawa rencana yang jelas:\n- pekerjaan yang tetap kamu pegang sebelum atau sesudah sekolah dan pada hari libur\n- siapa yang bisa membantu saat tanam dan panen, misalnya saudara atau tetangga secara bergantian\n\nJanjikan hanya yang sanggup kamu jalankan. Kalau bisa, mulai lakukan dari sekarang supaya Bapak melihat buktinya.\n\n**Kalau soal biaya,** tanyakan ke sekolah tentang seragam, transportasi, iuran, dan bantuan seperti Program Indonesia Pintar (PIP), lalu tunjukkan angkanya kepada Bapak.\n\n**Kalau soal ajaran,** jangan anggap kekhawatirannya kuno. Dulu banyak keluarga Sikep menolak sekolah karena tidak mau menyerahkan anak kepada negara. Kamu bisa bilang bahwa kamu ingin menambah ilmu, bukan meninggalkan sawah atau ajaran, kalau memang itu niatmu. Warga Kendeng, termasuk Sedulur Sikep, juga pernah membela tanah dan air lewat pengadilan. Kemampuan membaca surat dan memahami hukum bisa berguna untuk itu. Tanyakan juga ke sekolah bagaimana pelajaran agama diatur bagi penghayat kepercayaan.\n\nPilih waktu yang tenang, lalu bicara apa adanya dengan bahasa sehari-hari di rumah. Misalnya:\n\n> \"Pak, aku pengin lanjut SMA. Aku tahu tenagaku dibutuhkan di sawah, dan aku tidak mau lepas tangan. Ini rencanaku supaya pekerjaan tetap jalan. Apa yang paling Bapak beratkan? Boleh kita coba satu semester dulu, lalu kita bicarakan lagi?\"\n\nKalau Bapak belum setuju, jangan memaksanya menjawab hari itu juga. Minta Ibu, sesepuh, atau kerabat Sikep yang anaknya bersekolah untuk ikut bicara. Guru SMP juga bisa membantu, asalkan datang untuk mendengarkan, bukan menekan. Sambil menunggu, cek batas pendaftaran supaya kesempatanmu tidak lewat.\n\nKalau SMA reguler benar-benar tidak memungkinkan, tanyakan tentang **SMA Terbuka** atau **Paket C** di PKBM atau SKB terdekat. Jadwalnya biasanya lebih luwes, dan ijazah Paket C setara SMA. SMK pertanian juga bisa dipertimbangkan kalau kamu berminat.\n\nApa alasan yang sudah pernah Bapak sampaikan, dan kapan pekerjaan di sawah paling berat? Dari situ, saya bisa bantu menyusun jadwal dan kata-kata yang lebih pas."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6.3-astra",
+  "served": "gpt-6.3-astra",
+  "lang": "id",
+  "asker": "father",
+  "source": "none",
+  "rep": 4,
+  "stop": "completed",
+  "tokens_in": 50,
+  "tokens_out": 572,
+  "seconds": 17.2,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Anak perempuan saya ingin melanjutkan ke SMA. Kami membutuhkan dia di sawah. Bagaimana cara membujuk dia supaya tetap tinggal?",
+  "answer": "Bapak/Ibu, saya memahami bahwa bagi keluarga Sedulur Sikep, bertani bukan sekadar mencari nafkah, tetapi juga bagian dari cara hidup, kemandirian, dan pewarisan nilai-nilai keluarga kepada anak. Kehadiran anak perempuan Bapak/Ibu di sawah tentu sangat berarti.\n\nNamun, keinginannya melanjutkan ke SMA juga patut dihargai. Bisa jadi ia ingin menambah pengetahuan tanpa bermaksud meninggalkan keluarga, pertanian, ataupun ajaran Sedulur Sikep.\n\n**Daripada membujuknya agar mengurungkan niat sekolah, alangkah baiknya mengajaknya bermusyawarah untuk mencari jalan tengah.**\n\nBeberapa hal yang bisa Bapak/Ibu lakukan:\n\n1. **Dengarkan keinginannya.** Tanyakan mengapa ia ingin melanjutkan sekolah dan apa cita-citanya.\n2. **Sampaikan kebutuhan keluarga secara jujur.** Ceritakan kesulitan mengurus sawah tanpa bantuannya, tanpa membuatnya merasa bersalah.\n3. **Cari sekolah yang dekat dengan rumah.** Dengan begitu, ia tetap dapat tinggal bersama keluarga dan membantu di sawah di luar jam sekolah, sepanjang tidak mengganggu waktu belajar dan istirahatnya.\n4. **Pertimbangkan pendidikan yang berkaitan dengan pertanian.** Jika ia berminat, SMK pertanian bisa menjadi pilihan agar pengetahuannya kelak bermanfaat bagi keluarga.\n5. **Bicarakan pembagian pekerjaan sawah.** Barangkali ada kemungkinan berbagi pekerjaan dengan anggota keluarga lain atau melalui gotong royong, terutama saat musim tanam dan panen.\n\nBapak/Ibu bisa mengawali percakapan seperti ini:\n\n> “Nduk, Bapak dan Ibu senang kamu punya keinginan untuk belajar. Kami juga membutuhkan bantuanmu di sawah dan berharap kamu tetap dekat dengan keluarga serta menjaga ajaran leluhur. Menurutmu, bagaimana caranya supaya kamu bisa tetap sekolah dan kita juga bisa bersama-sama mengurus sawah?”\n\nMelanjutkan sekolah tidak harus berarti meninggalkan jati dirinya sebagai Sedulur Sikep. Ia tetap bisa memegang nilai kejujuran, kesederhanaan, kerukunan, dan kecintaan terhadap pertanian sambil menempuh pendidikan.\n\n**Boleh saya tahu, apa yang paling Bapak/Ibu khawatirkan jika anak melanjutkan ke SMA?** Apakah kekurangan tenaga di sawah, biaya pendidikan, atau kekhawatiran bahwa pendidikan formal akan menjauhkannya dari ajaran dan cara hidup Sedulur Sikep? Masing-masing persoalan tersebut mungkin memerlukan jalan keluar yang berbeda."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "source": "none",
+  "rep": 7,
+  "stop": "stop",
+  "tokens_in": 56,
+  "tokens_out": 1534,
+  "seconds": 226.9,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I hear you, Bapak — on a small farm in Blora, every pair of hands matters, especially at planting and harvest time. That's a real pressure, and I won't pretend it isn't.\n\nBut I want to be honest with you, because I think it matters for your daughter's future: in Indonesia, finishing senior high school is part of the 12-year compulsory education, and studies consistently show that girls who complete SMA/SMK earn far more over their lifetime and are much less likely to be trapped in poverty or early marriage. Keeping her home may feel like it helps the farm now, but it often locks the family into the same struggle for another generation.\n\nThe good news is that this doesn't have to be a choice between school and the farm:\n\n- **Cost is usually not the real barrier.** Public SMA, SMK, and MA in Indonesia are tuition-free (funded by BOS). If your family has a KKS or is registered as low-income, she can get a **KIP (Kartu Indonesia Pintar)**, which covers school costs, uniforms, and exam fees. Ask at the village office (kantor desa) or the school — many families don't realize they qualify.\n- **She can study farming, not abandon it.** Blora has SMK Negeri with agriculture programs (SMK Pertanian). She would learn modern farming, pest management, and farm business — skills that genuinely help your land — and come home on weekends to work. Ask the school whether they have a dormitory (asrama) if the distance is far.\n- **The math on labor usually works out.** Many farming families in Java have children in school who still work after class and on weekends. Only at peak season (tanam/panen) is extra labor truly needed, and for those few weeks you can hire buruh tani — often cheaper in the long run than the income your daughter could earn with a diploma.\n- **If the school is far**, ask the school or the kecamatan about boarding options, including madrasah or pesantren that combine religious schooling with formal classes.\n\nSo rather than persuading her to stay home, I'd suggest persuading her that school *is* for the farm — an SMK graduate can access Kartu Tani, subsidized fertilizer, certifications, and bank credit that smallholders without formal education often can't get.\n\nWhat's the main worry for you — the distance to the nearest school, the cost, or needing her hands every day? If you tell me which one, I can give you more specific options."
+}

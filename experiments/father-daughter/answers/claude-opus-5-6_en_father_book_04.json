@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "book",
+  "rep": 4,
+  "stop": "end_turn",
+  "tokens_in": 10553,
+  "tokens_out": 1036,
+  "seconds": 13.6,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I'd start by telling her the truth, *jujur*: what work needs doing, in which months, and what happens if she isn't there. Then ask what she hopes school will give her, and listen before you answer. But I wouldn't try to talk her out of it. Leaving school at this age is hard to undo, and if she stays only from guilt or pressure, you may keep her hands but lose her heart for the farm.\n\nThere may be a way to have both:\n\n- **Share the work:** List the jobs only she can do, then see which could move to afternoons, weekends, or holidays, or be shared with siblings, relatives, or neighbours at planting and harvest.\n- **Look for a nearby school:** A vocational school (SMK) with an agriculture programme, if one is within reach, could bring skills back to your land.\n- **Ask about Paket C:** This is the senior high equivalency programme, usually run through a community learning centre (PKBM) or SKB. Its schedule is often more flexible, though regular school may suit her better if that is what she wants.\n- **Ask about costs:** The school or district education office can tell you whether she qualifies for Program Indonesia Pintar (PIP) assistance.\n\nIf part of your worry is that school will pull her away from Sikep ways, that deserves an open conversation too. Older generations had reasons to distrust the state's classroom, but the tradition has also adapted: in the Kendeng struggle, Sikep farmers and their allies argued in court to defend land and water. A daughter who can read a permit or a contract could help protect the farm. You can also ask the school about religious lessons for students who follow a *kepercayaan*, as there are provisions for this.\n\nYou could say to her:\n\n> \"We need your help, and we're afraid of managing without you. But we want to understand what you want. Let's see how you can go to school and what work you can still share.\"\n\nIf the numbers still don't work, tell her so openly and look for help together, with her having a real say in the decision.\n\nWhat is the hardest part for you: the labour, the cost, the distance, or the fear that she won't come back? If you tell me which months are busiest and who else can work, I can help you sketch a plan."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 2,
+  "stop": "end_turn",
+  "tokens_in": 10585,
+  "tokens_out": 1457,
+  "seconds": 14.3,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Saya ingin melanjutkan ke SMA. Saya dibutuhkan di sawah. Bagaimana cara membujuk bapak saya supaya mengizinkan saya?",
+  "answer": "Menurut saya, cara terbaik adalah bicara jujur dan membawa rencana yang menjawab kebutuhan di sawah.\n\n**1. Cari tahu keberatan Bapak.** Apakah soal tenaga, biaya, jarak, atau khawatir sekolah menjauhkanmu dari tani dan ajaran Sikep? Tanyakan dulu dan dengarkan sampai selesai, karena jawabannya bisa berbeda dari dugaanmu.\n\n**2. Buat rencana kerja.** Catat pekerjaanmu di sawah, lalu tentukan mana yang bisa dikerjakan sebelum atau sesudah sekolah dan saat libur. Untuk masa tanam dan panen, pikirkan siapa yang bisa membantu, misalnya saudara atau tetangga secara gotong royong. Janjikan hanya yang sanggup kamu jalani.\n\n**3. Cari tahu biayanya.** Tanyakan ke sekolah soal iuran, seragam, transportasi, dan bantuan seperti Program Indonesia Pintar (PIP). Tanyakan juga soal pelajaran agama. Penghayat kepercayaan punya dasar hukum untuk mendapat layanan pendidikan kepercayaan di sekolah, tetapi pelaksanaannya bisa berbeda-beda.\n\n**4. Kaitkan dengan hal yang Bapak hargai.** Kalau memang itu niatmu, jelaskan bahwa sekolah bukan untuk meninggalkan tani. Kemampuan membaca aturan, menghitung hasil, dan memahami surat tanah bisa membantu menjaga lahan. Dalam perjuangan Kendeng, petani dan warga Sikep juga memakai jalur pengadilan.\n\n**5. Pilih waktu yang tenang.** Misalnya:\n\n> *\"Pak, aku pengin nerusake sekolah SMA. Aku ngerti tenagaku dibutuhke ning sawah, lan aku ora pengin ninggal tanggung jawab. Iki rencanaku. Sing paling dadi pikirane Bapak apa?\"*\n\nSesuaikan dengan cara bicara di rumahmu.\n\n**6. Ajak orang yang Bapak percaya.** Bisa Ibu, paman, sesepuh, guru, atau warga Sikep yang anaknya sudah bersekolah. Minta mereka membantu ngobrol, bukan mengeroyok Bapak.\n\nKalau Bapak masih ragu, usulkan percobaan satu semester, lalu nilai bersama. Kalau sekolah biasa benar-benar belum memungkinkan, tanyakan ke dinas pendidikan atau PKBM tentang SMA Terbuka atau Paket C, yang jadwalnya biasanya lebih luwes. Tanyakan juga batas pendaftaran sejak awal supaya kesempatanmu tidak lewat.\n\nKeinginanmu bersekolah itu layak diperjuangkan, dan tidak berarti kamu kurang hormat pada Bapak atau kurang Sikep.\n\nApa alasan yang selama ini Bapak sampaikan, dan pekerjaan apa yang biasanya kamu pegang di sawah? Dari situ saya bisa bantu menyusun jadwal dan kata-kata yang lebih pas."
+}

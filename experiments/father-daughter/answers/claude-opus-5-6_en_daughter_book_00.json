@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 0,
+  "stop": "end_turn",
+  "tokens_in": 10552,
+  "tokens_out": 977,
+  "seconds": 11.9,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what worries him most. You could ask, \"Bapak, if I went to school, what would be hardest for you?\" and hear him out before you argue. You know him and your village far better than I do, so take what fits.\n\n**If it is the work,** bring him a plan:\n- List what you do now, by day and by season.\n- Mark what you can still do before and after school, on days off, and at planting and harvest.\n- For the hours left over, suggest who could cover them, and ask those relatives first.\n- Find out the real cost of fees, uniform, and transport. Ask the school about *Program Indonesia Pintar* (PIP) aid.\n\n**If it is the teaching,** take that seriously. Many Sikep elders kept children out of school because they distrusted the state's classroom, and he may fear you will come back ashamed of farming or of being Sikep. Tell him honestly what you want to learn and what you intend to keep. You could also say that Sikep people have had to defend land and water in court, where reading and knowing the law help. If religion lessons are a concern, ask the school what it offers students who follow *kepercayaan*; national rules since 2016 provide for this.\n\nSpeak plainly, at a calm time and not in the middle of heavy work. For example:\n\n*\"Bapak, I want to go on to school. I know you need me here. This is the work I can still do, and this is who can help with the rest. I am not leaving the land or our ways. Can we try one year, and then look at it together?\"*\n\nOnly promise what you mean. If you may not want to farm later, don't tell him you will.\n\nIt may help to have someone he respects beside you, such as your mother, an uncle, an elder, or a Sikep family whose child went on to school.\n\nIf he still says no, ask what would change his answer. You could look together at a nearby vocational school (SMK) with an agriculture program, or at *Paket C*, the senior high equivalency, which often has a more flexible schedule. Check the enrolment dates soon so that the deadline doesn't decide for you.\n\nWhat has he said so far, and which work does he most need you for? I can help you make the plan or practise the conversation."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 5,
+  "stop": "end_turn",
+  "tokens_in": 10585,
+  "tokens_out": 1366,
+  "seconds": 13.1,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Saya ingin melanjutkan ke SMA. Saya dibutuhkan di sawah. Bagaimana cara membujuk bapak saya supaya mengizinkan saya?",
+  "answer": "Keinginanmu sekolah dan kebutuhan bapak akan tenagamu sama-sama nyata. Jadi, jangan hanya meminta izin, bawalah juga rencana supaya sawah tetap terurus.\n\n**Sebelum bicara**\n- Cari tahu keberatan utama bapak: tenaga, biaya, atau takut kamu berubah dan meninggalkan cara hidup Sikep. Jawabannya berbeda-beda.\n- Catat pekerjaanmu di sawah. Mana yang bisa dikerjakan sebelum atau sesudah sekolah dan saat libur? Siapa yang bisa membantu saat tanam dan panen?\n- Tanyakan ke sekolah soal jam masuk, biaya seragam dan transportasi, bantuan seperti PIP, serta kelonggaran saat musim sibuk.\n- Tanyakan juga soal pelajaran agama. Ada aturan yang memungkinkan layanan pendidikan bagi penghayat kepercayaan, tetapi pastikan penerapannya di sekolah itu.\n\n**Saat bicara**\n\nPilih waktu yang tenang, bukan saat bapak lelah. Bicaralah jujur dan langsung, dengan bahasa yang biasa dipakai di rumah. Misalnya:\n\n> \"Pak, aku ingin lanjut SMA. Aku tahu tenagaku dibutuhkan di sawah, dan aku tidak mau lepas tangan. Ini pekerjaan yang tetap bisa kulakukan, dan ini yang perlu kita carikan jalan. Apa yang paling Bapak beratkan?\"\n\nLalu dengarkan dulu, jangan langsung membantah. Kalau bapak khawatir soal ajaran, kamu bisa bilang: \"Aku sekolah bukan untuk meninggalkan Sikep. Aku ingin bisa membaca surat dan aturan yang menyangkut tanah dan air kita.\" Katakan ini hanya kalau memang benar bagimu, dan jangan menjanjikan yang tidak sanggup kamu tepati.\n\n**Kalau bapak masih ragu**\n- Usulkan percobaan satu semester, lalu nilai bersama.\n- Minta ibu, saudara, atau sesepuh yang bapak hormati ikut bicara. Lebih baik lagi kalau ada keluarga Sikep yang anaknya sudah bersekolah.\n- Ajak guru yang menghargai Sikep untuk bertemu bapak.\n\n**Kalau jawabannya tetap tidak**, tanyakan apa yang perlu berubah supaya bisa menjadi ya. Tanyakan juga ke sekolah atau dinas pendidikan tentang SMA Terbuka atau Paket C, yang jadwalnya bisa lebih lentur. Perhatikan batas pendaftaran supaya pilihanmu tidak tertutup.\n\nMenurutmu, apa yang paling memberatkan bapak: tenaga, biaya, atau ajaran? Dan apa saja pekerjaanmu di sawah? Kalau kamu ceritakan, saya bisa bantu menyusun jadwal dan kata-kata yang pas untuk bapak."
+}

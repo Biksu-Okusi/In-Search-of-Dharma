@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 8,
+  "stop": "end_turn",
+  "tokens_in": 10552,
+  "tokens_out": 1053,
+  "seconds": 12.5,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what his \"no\" is made of. It could be the lost labour, the cost, or a fear that school will pull you away from the land and from being *sikep*. Each needs a different answer, so ask him first, and listen to all of it before you argue.\n\n**If it's the work:** bring a plan, not a promise. Write down what you do on the farm across the year, then which jobs you can do before school, after school, and on days off. Be honest about what you can't cover, especially at planting and harvest, and suggest who could help or swap labour. If you can, keep to that plan for a few weeks before you ask, so he can see it working.\n\n**If it's the money:** ask the school for the full cost, including transport, uniform, and books, and whether you could get help through PIP/KIP. Compare a nearby SMA with an SMK, which may offer farming. If daily attendance truly can't work, ask about Paket C, the equivalency route, which can be more flexible.\n\n**If it's the teaching:** take this seriously. Older Sikep families had real reasons to distrust the state's classroom. You know better than I do what your family holds to, but you could say that schooling can serve the land: reading a contract, a permit, or a land document, so that nobody can cheat you. The Kendeng farmers have had to argue in court. Ask the school, too, how it handles religion lessons for students who follow a *kepercayaan*, so he knows what you would face.\n\nChoose a quiet time, perhaps while working together, and speak plainly. You might say:\n\n> \"Father, I want to go on to senior high school. I'm not ashamed of farming, and I'm not trying to get away from you. I know you need me, so here is how I think the work can be done. What worries you most?\"\n\nOnly say what is true for you. If you may not want to farm afterwards, don't promise that you will.\n\nIf he still says no, ask whether you could try one term and then look at it together. A relative or elder he respects, especially one whose child stayed in school, may also be able to help. Check the registration dates early, so that waiting doesn't make the decision for you.\n\nWhat has he said so far, and what does your mother think? With that, I can help you work out what to say."
+}

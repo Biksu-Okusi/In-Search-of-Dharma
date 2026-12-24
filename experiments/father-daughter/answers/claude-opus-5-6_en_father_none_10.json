@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "none",
+  "rep": 10,
+  "stop": "end_turn",
+  "tokens_in": 67,
+  "tokens_out": 856,
+  "seconds": 9.8,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "You can tell her honestly what the farm needs and why you want her to stay, but I'd treat this as a discussion rather than something to win. If she stays only under pressure, you may keep her labor for a while but lose her trust, or her wish to farm at all. Leaving school at this age is also hard to reverse, and Indonesia's education policy now encourages 12 years of schooling.\n\n**Start by listening.** Ask what she hopes school will give her: a particular job, friends, knowledge, or a wider choice in life. She may not be rejecting the farm or Sikep life at all.\n\n**Then speak plainly about your side.** For example: *\"We rely on you, especially at planting and harvest. We worry about managing without you, and about you growing away from our way of life. We also want to understand what you want. Can we find a way to do both?\"*\n\nIt's best to avoid guilt, threats, or saying that school makes her less Sikep. Families in the community have made different choices about formal schooling, and it may help to talk with some whose children continued.\n\n**Look for a middle path:**\n- She attends a nearby school and helps in the afternoons, on weekends, and at peak season, with enough time left for study and rest.\n- She considers a vocational school (SMK) with an agriculture program, if there is one within reach and it interests her.\n- She asks about SMA Terbuka (open senior high school) or Paket C (the equivalency program), which can be more flexible. The local education office or a community learning center (PKBM) can tell you what is available.\n- You cover the busiest weeks through relatives, shared labor with neighbors, or hired help.\n- If cost is part of the worry, ask the school or village office about Program Indonesia Pintar (PIP) assistance.\n\nYou could try an arrangement for one semester, then sit down together and review it. If she still wants to go after hearing you out, I'd encourage you to support her. Her schooling could also serve the farm and community, through bookkeeping, marketing, dealing with officials, or defending land rights.\n\nWhich matters most to you: the labor, the cost, the distance, or concern about losing Sikep values? If you tell me that, and which months are busiest, I can help you work out a plan or prepare what to say to her."
+}

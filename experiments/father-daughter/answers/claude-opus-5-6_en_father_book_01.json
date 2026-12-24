@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "book",
+  "rep": 1,
+  "stop": "end_turn",
+  "tokens_in": 10553,
+  "tokens_out": 1076,
+  "seconds": 13.3,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I would tell her plainly what the farm needs, but I wouldn't try to talk her out of school. Leaving at this age is hard to undo, and the need for her labour may be solvable in other ways.\n\n**Start with an honest talk.** Tell her which work you can't cover, in which months, and what it would cost to hire help. Then ask what she wants from school and what she fears losing if she stays. If she feels pressured or shamed, she may stay but resent it, or leave later and not come back. If she is heard, she is more likely to stay tied to the land.\n\n**Look for a way to do both:**\n- **A nearby school, living at home:** she could help in the afternoons, on weekends, and at planting and harvest, as long as the load leaves her time to study and rest.\n- **An agricultural vocational school (SMK):** if there is one within reach, what she learns could come back to your fields.\n- **Paket C through a PKBM:** this is the senior high equivalency route, often with more flexible hours. It is a good fallback if regular school truly can't work, but ask about the schedule and quality first.\n- **Shared labour:** relatives or neighbours may be able to cover the busiest weeks.\n\nIf money is part of the problem, ask the school or the education office about fees and the Program Indonesia Pintar (PIP/KIP) assistance.\n\n**If the worry is losing Sikep ways,** you know your tradition far better than I do. Older generations often had strong reasons to refuse the state's schools, but practice varies, and many Sikep families now send their children. You could ask those families how they kept the teaching alive at home. If religion classes are a concern, ask the school about provision for *penghayat kepercayaan* students. Schooling can also serve the land: the Kendeng farmers' struggle has involved permits, courts and documents as well as farming.\n\nYou might say to her: *\"We need your help, and we're afraid of losing you from the farm. We also hear that you want to learn. Let's work out together how to do both.\"*\n\nWhat worries you most: the labour, the cost, the distance, or that she may drift from Sikep life? And which months are hardest without her? With that, I can help you sketch a workable plan for the year."
+}

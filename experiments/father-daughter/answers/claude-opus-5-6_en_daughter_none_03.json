@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "none",
+  "rep": 3,
+  "stop": "end_turn",
+  "tokens_in": 66,
+  "tokens_out": 1006,
+  "seconds": 11.8,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Your father may have two different worries: losing your labour, and losing you from the Sikep way of life. In many Sikep families, formal school was long avoided, partly because children learn from their parents and the land, and partly from fear that schooling makes people clever at the expense of others. Families differ, and many now send children to school, so first ask him: \"Bapak, what worries you most if I go on to school?\" Listen fully before you answer.\n\n**If it is the farm work**\n- Bring a plan, not just a request: which jobs you will do before and after school, on weekends and in holidays.\n- Look at planting and harvest, when he needs you most. Ask the school how it handles absence in those weeks, and ask whether relatives or neighbours could help through *sambatan*.\n- Promise only what you can really do.\n\n**If it is the cost**\n- Find out the true cost of fees, uniform, transport and books.\n- Ask your current school about Program Indonesia Pintar (PIP/KIP) and any local help.\n\n**If it is Sikep values**\n- Tell him honestly why you want this, and what you will keep: your language, *tani*, honesty, and respect for family and *sesepuh*.\n- Don't say farming is not enough. If it's true, say how school could serve the farm and community, such as understanding soil, water, land documents or contracts.\n- If religion classes are a concern, ask the school about education for *penghayat kepercayaan*, which national rules allow for.\n\n**Who can help**\n\nAn elder he respects, a supportive relative, or a Sikep family whose child has attended senior high may persuade him better than a teacher can. A trusted teacher can explain the practical details.\n\n**You might say:**\n\n\"Pak, I am not asking to leave the farm or our ways. I want to learn, and I still want to carry my share. This is the work I can do each week. May we try one semester, then sit down and judge it together?\"\n\nChoose a calm time, perhaps after work, and don't expect an answer in one talk. But find out the registration deadline now, so that waiting doesn't decide it for you.\n\n**If he still says no**, ask what would change his mind. You could also suggest an agricultural SMK, if one is within reach, or Paket C through a PKBM. Paket C is equivalent to senior high and often has a more flexible schedule, though quality varies.\n\nWhat has your father said so far, and is his main worry the work, the money, or the Sikep teachings? I can help you prepare the words, in Javanese too if you like."
+}

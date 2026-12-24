@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "book",
+  "rep": 6,
+  "stop": "end_turn",
+  "tokens_in": 10553,
+  "tokens_out": 979,
+  "seconds": 12.8,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I wouldn't try to talk her out of it. She wants this, and leaving school at this age is hard to undo, while farm work can often be rearranged. But your need is real too, so I'd look for a way to do both.\n\n**Start by asking, not persuading.** What does she want from school, and what does she fear would happen if she stayed? Then tell her plainly what the farm needs: which tasks, which months, and what happens if they aren't done. If money or the loss of her labour is the worry, say so. *Jujur* goes both ways, and she should be able to say no without being made to feel she has betrayed the family.\n\n**Then look for an arrangement:**\n- **A nearby school, with farm work at agreed times.** She could help at weekends, in holidays, and at planting and harvest, with enough time left for study and rest.\n- **A vocational school (SMK) with an agriculture programme**, if there is one within reach and it interests her.\n- **Paket C**, the senior secondary equivalency programme, usually run through a local PKBM. Its schedule is often more flexible, but I'd treat it as a fallback if she wants regular school.\n- **Financial help.** Ask the school or the education office about Program Indonesia Pintar (PIP) and whether she qualifies.\n- **Cover for her work.** Could relatives or neighbours exchange labour at the busiest times, or could tasks be shared differently among everyone at home, including any brothers?\n\nIf part of your worry is that school will draw her away from Sikep life, tell her that too. Many Sikep did keep their children out of state schools in the past, but practice has changed in many families, and it may help to talk with Sikep parents whose children have gone. Schooling need not mean leaving the land. The Kendeng farmers have had to argue in courtrooms, and someone who can read a permit or a contract can help protect land and water. What keeps her close to the teaching is more likely to be the life you share at home than being kept from school.\n\nYou might say to her: *\"We need your help, and I worry about how we'll manage. But I've heard that you want this. Let's work out together how you can go and how the work will get done.\"*\n\nWhat work do you most need her for, and at what times of year? With that, I can help you sketch a plan around the school calendar."
+}

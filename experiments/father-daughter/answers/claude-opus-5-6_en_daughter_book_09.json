@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 9,
+  "stop": "end_turn",
+  "tokens_in": 10552,
+  "tokens_out": 1001,
+  "seconds": 11.7,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what his \"no\" is made of. It could be the lost labour, the cost, or a worry that school will pull you away from being Sikep, and each needs a different answer. Ask him, \"What worries you most if I go?\", and let him finish before you reply.\n\n**If it's the farm,** bring a plan. Write down which jobs you do now, which you can still do before and after school and on days off, and what happens at planting and harvest. Be honest about the hours you can't cover, and suggest who could, perhaps a sibling or a labour exchange with neighbours. Only promise what you can keep.\n\n**If it's money,** find out the real costs first: fees, uniform, transport, and books. Ask the school about *Program Indonesia Pintar* (PIP/KIP) assistance.\n\n**If it's about being Sikep,** take it seriously. Older generations had reasons to distrust the state's classroom. Tell him what you want to learn and how it could serve the family and the land: farming, soil and water, accounts, or reading contracts and permits. The Kendeng farmers had to argue their case in court, and it helps to have people of your own who can read such papers. Ask the school beforehand how it handles religion lessons for *penghayat kepercayaan*, as there are national rules providing for this, but practice may vary.\n\nChoose a quiet time, not the middle of heavy work. You could say something like:\n\n> \"Father, I want to go on to school. I know you need me here, and I'm not trying to leave the farm or our way of life. This is the work I can still do, and this is what I can't. Can we try it for one semester, then look at it together?\"\n\nIf he refuses, ask what would have to change for him to agree. A relative or elder he respects might help, especially one whose children have studied, but tell him you'd like to bring them in so he doesn't feel ambushed.\n\nIf full-time school really can't work, ask about *Paket C*, the senior high equivalency programme, which often has a more flexible timetable. Check enrolment dates soon, so the decision isn't made for you by a deadline.\n\nWhat has your father said so far, and what work does he most need you for? With that, I can help you draft the plan or put the words into Javanese or Indonesian."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "book",
+  "rep": 2,
+  "stop": "end_turn",
+  "tokens_in": 10553,
+  "tokens_out": 945,
+  "seconds": 12.0,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I would start with an honest conversation rather than persuasion, because she may have good reasons to go, and leaving school at this age is hard to undo. *Jujur* applies here: tell her plainly what the farm needs, and let her answer just as plainly.\n\nYou could say: *\"We are short of hands, especially at planting and harvest. I am worried about how we will manage. What do you hope to get from school, and what do you think we should do?\"*\n\nThen listen before deciding. Try not to make her feel that wanting school is a betrayal of the family or of being Sikep. If she stays only out of guilt, you may gain her labour but lose her willingness.\n\nIt may also help to separate two questions. **Is the worry about labour, or about what school will do to her as wong sikep?** Earlier generations often refused school because it belonged to the state, but Sikep families have not all made the same choice, and the tradition has changed before. Schooling could also serve the land: the Kendeng farmers have had to argue in court over permits and water.\n\nIf the worry is labour, there may be a way to do both:\n\n- She works mornings, weekends and holidays, with the heaviest work shared among siblings, relatives or neighbours at planting and harvest.\n- She attends a nearby vocational school (SMK) with an agriculture programme, if there is one.\n- She studies for Paket C, the senior high equivalency, through a local PKBM. The schedule is often more flexible.\n- If cost is part of it, ask the school or village office about Program Indonesia Pintar (PIP) assistance.\n\nYou could agree to try one term, then sit down together and see how both the farm and her studies are doing.\n\nMy own view is that if she truly wants to go, you should help her find a way. She can keep farming and remain Sikep with a diploma, and she will have more choices if a harvest fails or the land comes under threat.\n\nWhat work do you most need her for, and is it all year or mainly in certain seasons? And has she told you why she wants to continue? With that, I can help you work out a plan to discuss with her."
+}

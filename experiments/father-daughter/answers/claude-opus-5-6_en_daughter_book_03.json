@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 3,
+  "stop": "end_turn",
+  "tokens_in": 10552,
+  "tokens_out": 1024,
+  "seconds": 11.6,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what worries him most. You say you are needed on the farm, so it may be the work, but it could also be money, fear that you will leave for good, or a feeling that school pulls people away from Sikep ways. Ask him plainly, and listen to the whole answer before you argue.\n\n**If it is the work,** bring him a plan. List what you do now and what you can still do before school, after school, and on days off. Be honest about what you can't cover, especially at planting and harvest, and work out who could help. Promise only what you can keep up.\n\n**If it is money,** find out the full cost first: transport, uniform, books, and fees. Ask the school about the Program Indonesia Pintar (PIP) and other help.\n\n**If it is about being Sikep,** take it seriously. Many Sikep elders kept children out of school because it belonged to a state they did not trust. But the teaching is also about honesty, working with your own hands, and caring for land and water. You could say that school can serve those things: reading a contract or permit, understanding prices, soil, and water, and not being cheated. The Kendeng farmers took their case to court, where such skills matter. Only say this if you mean it. Ask the school how it handles religion lessons too, since there are provisions for students who follow *kepercayaan*.\n\nYou could say something like:\n\n> \"Father, I want to go on to senior high school. I know you need me here, and I am not ashamed of farming. This is the work I can still do, this is what I can't, and this is what it will cost. What worries you most? Could we try it for one year, then talk again?\"\n\nChoose a quiet time, perhaps while you are working together. If he says no, ask what would have to change for him to say yes. It may also help to have someone he respects speak with him, such as your mother, an uncle, an elder, or a Sikep family whose child has gone to senior high school.\n\nIf full-time school really can't work now, ask about a vocational school (SMK) with an agriculture program, or Paket C, the senior high equivalency, which often has a more flexible schedule. Check the registration dates soon so the choice isn't made by a missed deadline.\n\nWhat has your father said so far, and what work does he most need you for? With that, I can help you prepare what to say, in Javanese if you like."
+}

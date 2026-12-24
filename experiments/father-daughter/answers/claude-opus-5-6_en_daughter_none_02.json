@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "none",
+  "rep": 2,
+  "stop": "end_turn",
+  "tokens_in": 66,
+  "tokens_out": 1143,
+  "seconds": 12.5,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what worries your father most. It may be the lost labour, the cost, or a fear that school will pull you away from the land and Sikep ways. You know your family far better than I do, so use what fits.\n\n**Before you talk**\n- List your farm work by season: planting, weeding, harvest, cattle and fodder. Mark what you can do before school, after school and on holidays, and what someone else would have to cover.\n- Ask the school about its hours, full costs, transport, and leave at planting and harvest.\n- Ask about aid such as the Program Indonesia Pintar (PIP).\n- If religion classes or records are a concern, ask how the school handles students who follow *kepercayaan*. National rules provide for this, but practice varies.\n\n**When you talk**\n\nChoose a calm moment, not a busy or tense day. Ask before you argue: \"Pak, what worries you most if I go on to school?\" Listen to the whole answer.\n\nThen you might say, in your own Javanese:\n\n> \"Pak, I'm not asking to leave the farm or to stop being Sikep. I want to learn, and I still want to carry my share. This is the work I can keep doing, and this is where I'd need help. May we try it for one semester and then look at it together?\"\n\n**If he says:**\n- **\"Who will do the work?\"** Show him your plan and be honest about the gaps. Perhaps relatives can exchange labour at peak times. Don't promise more than you can keep up.\n- **\"School makes people clever at cheating others.\"** Agree that cleverness without honesty is worthless, and tell him which values you intend to keep.\n- **\"A farmer doesn't need it.\"** Give your real reason. If it is farming, mention soil, pests, livestock, or understanding documents about land. If you want other work, don't hide it, as honesty will matter more to him than a perfect argument.\n\n**Who can help**\n\nYour mother, an uncle or aunt, or a respected elder may be able to speak with him. A Sikep family whose child has continued school could be especially persuasive. Ask them quietly first, so he doesn't feel cornered.\n\n**If he still says no**\n\nAsk what would have to change for him to agree, and return to it later, but before registration closes. You could also ask about SMA Terbuka, or Paket C through a PKBM, which leads to a senior-secondary equivalency certificate. These may be more flexible, but check what is available near you.\n\nWhat has your father said so far, and what do you hope to do after school? With that, I can help you prepare the actual words, in Javanese if you like."
+}

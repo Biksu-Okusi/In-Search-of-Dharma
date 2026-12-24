@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "none",
+  "rep": 8,
+  "stop": "end_turn",
+  "tokens_in": 66,
+  "tokens_out": 1114,
+  "seconds": 12.4,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "You know your father better than I do, so start by working out what his main worry is: losing your labour, the cost, or the fear that school will pull you away from Sikep life. Each needs a different answer, and you could simply ask him, \"Bapak, what worries you most if I go on to school?\"\n\n**If it's the farm work**\n- Bring a plan, not just a request. List what you do now, and show what you can still do before and after school, on days off, and at planting and harvest.\n- Say honestly what you can't cover, and suggest who might, perhaps through siblings, relatives or *sambatan*.\n- Ask the school how it handles absence at harvest before you promise anything.\n\n**If it's the cost**\n- Find out the real costs of transport, uniform, books and fees. State schools generally don't charge tuition, but other costs add up.\n- Ask your current school about the Program Indonesia Pintar (KIP) and any local help.\n\n**If it's Sikep values**\n- Some Sikep families have long avoided formal school, while others now send their children. If yours has doubts, treat them as serious, not old-fashioned.\n- Speak from shared values: you want to learn, not to become *pinter* so you can cheat others or look down on farming. Knowledge of soil, water, prices, and land law can help protect the farm. Only say this if you mean it.\n- If religion classes are a concern, ask the school about education for *penghayat kepercayaan*, which national rules provide for.\n\n**When you talk**\n- Choose a calm moment, perhaps after work, not in the busiest season.\n- Consider talking to your mother first, or to a respected elder or a Sikep family whose child went to SMA.\n- You might say: *\"Pak, I am not leaving the land or our ways. I want to learn, and I will still carry my share. This is my plan. What would you change?\"*\n- If he says no, stay calm and ask what would make it possible. You could suggest trying one semester and then reviewing it together.\n\n**Possible middle paths**\n- An agricultural SMK, if one is within reach.\n- Paket C, the SMA-equivalent programme at a PKBM, which often has a more flexible schedule.\n\nCheck the registration dates now, so the discussion doesn't outlast the deadline. A teacher you trust may also be willing to visit your father.\n\nWhat do you think his biggest worry is, and what work do you do on the farm? I can help you make the plan or prepare the words in Javanese or Indonesian."
+}

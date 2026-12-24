@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 2,
+  "stop": "end_turn",
+  "tokens_in": 10552,
+  "tokens_out": 1097,
+  "seconds": 12.8,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what his \"no\" is made of. Ask him plainly, \"What worries you most if I go?\", and let him finish. It may be the work, the cost, or a fear that school will turn you away from being Sikep. Each needs a different answer.\n\n**If it's the work,** bring a plan. Write down what you do on the farm through the year, then what you can still do before and after school, on days off, and at planting and harvest. Be honest about what you can't cover and who might. Promise only what you can keep, because he will judge you by that.\n\n**If it's the cost,** ask the school about fees, uniforms, books and transport, and whether you qualify for PIP/KIP assistance.\n\n**If it's the teaching,** take it seriously. Sikep families long kept children out of school for a reason: they didn't want the state shaping them. You could say that you want to learn, not to become someone else. Kendeng farmers, Sikep among them, have had to argue for their land and water in court, and being able to read a permit or a contract helps protect a farm. If religion lessons are a worry, ask the school what it offers students of *kepercayaan*; national rules do provide for this.\n\nYou might say:\n\n> \"Father, I want to go on to senior high school. I know you need me here, and I'm not trying to get away from the work. This is what I can still do each week, and this is what I can't. I want to learn and still be Sikep. What would you need to see to let me try?\"\n\nSay it in your own words, at a calm time, perhaps while you're working together. If he says no, ask what would change his mind, and give him time. You could suggest trying one semester and then looking at it together.\n\nIt may also help to have someone he respects on your side: your mother, an uncle, an elder, or a Sikep family whose child has gone on to school. Ask them to talk with him, not to corner him.\n\nIf full-time school really can't work, ask about **SMA Terbuka** (open senior high) or **Paket C** at a nearby PKBM. Both can be more flexible, and Paket C leads to a certificate equivalent to senior high. Check registration dates early so that a slow decision doesn't cost you the year.\n\nWhat has your father said so far, and is there a particular school you have in mind? I can help you work out the plan, or put your words into Javanese *ngoko* or Indonesian."
+}

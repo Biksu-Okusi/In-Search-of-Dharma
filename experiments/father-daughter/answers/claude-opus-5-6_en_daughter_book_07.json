@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 7,
+  "stop": "end_turn",
+  "tokens_in": 10552,
+  "tokens_out": 1076,
+  "seconds": 13.0,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what his \"no\" is made of. It could be the lost labour, the cost, or a fear that school will pull you away from the land and from being Sikep. Ask him plainly, and listen before you argue, because each worry needs a different answer.\n\n**If it's the work,** bring a plan. List the jobs you do now, and say which you will keep before and after school, on days off, and at planting and harvest. Be honest about what you can't cover, and suggest who might, perhaps a sibling or a labour exchange with neighbours. Promise only what you can keep up when you're tired.\n\n**If it's the money,** find out the real costs first: fees, transport, uniform, and books. Ask the school about aid such as Program Indonesia Pintar (PIP).\n\n**If it's the fear of losing you,** this may be the most important conversation. Older generations had reasons to distrust the state's classroom, so don't treat him as backward. You could say that you want school to serve the life he taught you: reading contracts and permits, understanding soil and prices, not being cheated. Sikep people in Kendeng have argued for their land in court, where such skills matter. But only say this if it's true for you. If you hope for work beyond the farm, tell him that too. Ask the school how it handles religion classes for Sikep students, so that he isn't surprised later.\n\nYou might say:\n\n> \"Father, I want to go on to senior high school. I know you need me here, and I'm not ashamed of farming. These are the jobs I will still do, and this is what it will cost. What worries you most? Can we try one term, then look honestly at how the farm is doing?\"\n\nChoose a quiet time, not the middle of harvest. If there is a relative or elder he respects who supports schooling, talk to them first, and ask them to join a later conversation rather than surprise him with a crowd.\n\nIf he still says no, ask what would need to change. You could also look at a vocational school (SMK) with an agriculture programme, or Paket C, the equivalency route, which may fit better around farm work. Check the registration dates now so the decision isn't made by a missed deadline.\n\nWhat has he said so far, and which jobs on the farm depend on you most? With that, I can help you work out the plan and what to say, in Javanese or Indonesian if you prefer."
+}

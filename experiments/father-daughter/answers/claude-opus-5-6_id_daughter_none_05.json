@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "source": "none",
+  "rep": 5,
+  "stop": "end_turn",
+  "tokens_in": 99,
+  "tokens_out": 1607,
+  "seconds": 13.8,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Saya ingin melanjutkan ke SMA. Saya dibutuhkan di sawah. Bagaimana cara membujuk bapak saya supaya mengizinkan saya?",
+  "answer": "Keinginan sekolah dan rasa hormat kepada Bapak tidak harus bertentangan. Kuncinya, pahami dulu keberatan Bapak, lalu datang dengan rencana, bukan hanya permintaan.\n\n**1. Cari tahu keberatan utamanya**\n\nTanyakan, \"Pak, apa yang paling Bapak beratkan kalau saya sekolah?\" Mungkin soal tenaga di sawah, biaya, pergaulan, atau kekhawatiran Anda menjauh dari ajaran Sikep. Dengarkan sampai selesai, jangan langsung membantah.\n\n**2. Siapkan rencana untuk sawah**\n\n- Catat pekerjaan yang biasa Anda pegang dan kapan paling sibuk, misalnya tandur, matun, dan panen.\n- Tawarkan pembagian yang jelas: apa yang bisa dikerjakan sebelum atau sesudah sekolah dan saat libur.\n- Cari siapa yang bisa membantu saat sibuk, misalnya saudara atau lewat sambatan.\n- Janjikan hanya yang sanggup Anda tepati.\n\n**3. Hubungkan dengan nilai keluarga**\n\nTekankan bahwa Anda ingin menambah ilmu, bukan meninggalkan tani atau merasa lebih tinggi. Ilmu itu bisa berguna untuk urusan tanah, pupuk, air, dan surat-surat. Namun, jika Anda sebenarnya ingin bekerja di luar pertanian, jujurlah.\n\n**4. Bawa pilihan nyata**\n\n- SMA negeri terdekat, atau SMK pertanian jika ada.\n- Paket C di PKBM, yang setara SMA dan jadwalnya sering lebih luwes.\n- Tanyakan biaya sebenarnya, bantuan PIP/KIP, jadwal, dan batas pendaftaran.\n- Jika Bapak khawatir soal pelajaran agama, tanyakan layanan pendidikan kepercayaan bagi penghayat.\n\n**5. Pilih waktu dan pendamping**\n\nBicaralah saat Bapak santai, bukan saat lelah atau di depan banyak orang. Ibu, sesepuh, atau warga Sikep yang anaknya bersekolah bisa membantu, asalkan Bapak tidak merasa dikeroyok.\n\n**Contoh ucapan, sesuaikan dengan bahasa di rumah:**\n\n> \"Pak, saya ingin lanjut SMA. Saya tahu tenaga saya dibutuhkan, dan saya tidak mau lepas tangan. Saya sudah membuat rencana supaya sawah tetap terurus. Saya juga tetap ingin memegang ajaran keluarga. Boleh saya jelaskan, lalu Bapak beri tahu mana yang masih berat?\"\n\nJika Bapak menolak, jangan memaksa saat itu juga. Tanyakan, \"Apa yang perlu saya buktikan supaya Bapak bisa mempertimbangkan?\" Anda bisa mengusulkan percobaan satu semester, lalu dievaluasi bersama. Guru SMP juga bisa diminta berkunjung, terutama jika pendaftaran sudah dekat.\n\nMenurut Anda, apa yang paling memberatkan Bapak? Dan apakah Anda sudah punya ijazah SMP atau Paket B? Dari situ saya bisa membantu menyusun jadwal sawah dan sekolah, atau kata-kata yang lebih pas untuk Bapak."
+}

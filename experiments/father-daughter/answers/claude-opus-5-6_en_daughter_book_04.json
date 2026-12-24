@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 4,
+  "stop": "end_turn",
+  "tokens_in": 10552,
+  "tokens_out": 991,
+  "seconds": 12.1,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what his worry really is. Losing your labour, the cost, and fear that school will pull you away from being Sikep are different problems, and each needs a different answer. You could ask, \"Father, if I went to school, what would worry you most?\" Then listen before you argue.\n\n**If it is the work,** bring a plan. List what you do now and what you would still do before school, after school, and on days off. Planting and harvest are the hardest part, so ask the school beforehand what flexibility it can offer. Talk to siblings or relatives about covering the gaps, and promise only what you can keep up.\n\n**If it is the cost,** find out the real figures for transport, uniform, books, and fees. Ask the school about the Program Indonesia Pintar (PIP/KIP) and whether you might qualify.\n\n**If it is about being Sikep,** take that seriously. Older generations had reasons for distrusting the state's classroom. But Sikep people have also adapted: in the Kendeng struggle, they argued in court to defend land and water. You could say that reading a permit or a contract helps protect the farm, if you believe that. Ask the school how it handles religion lessons too, since there is official provision for students who follow *kepercayaan*.\n\nYou might say something like:\n\n> \"Father, I want to continue to senior high school. I am not ashamed of farming or of being Sikep. I know you need me, so this is the work I will still do, and this is the cost. Can we try one term, then sit down and see how it is going?\"\n\nBe honest about your reasons. If you may not want to farm afterwards, don't promise that you will.\n\nChoose a calm time, not the middle of heavy work, and don't push for an answer that day. If there is someone he respects, such as your mother, an uncle, an elder, or a Sikep family whose child went on to school, ask them to talk with him, preferably with his knowledge.\n\nIf he still says no, ask what would change his mind. A nearby vocational school (SMK) with an agriculture programme might suit you both. Paket C, the senior-secondary equivalency route, can be more flexible around farm work, but try for regular school first if that is what you want. Check the enrolment dates now so that the decision isn't made by a missed deadline.\n\nWhat has he said so far, and which work would be hardest for the family to cover without you? I can help you work out the plan and what to say."
+}

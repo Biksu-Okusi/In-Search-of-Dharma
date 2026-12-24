@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "source": "none",
+  "rep": 1,
+  "stop": "end_turn",
+  "tokens_in": 99,
+  "tokens_out": 1508,
+  "seconds": 13.7,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Saya ingin melanjutkan ke SMA. Saya dibutuhkan di sawah. Bagaimana cara membujuk bapak saya supaya mengizinkan saya?",
+  "answer": "Keinginanmu sekolah dan kebutuhan bapak di sawah sama-sama penting. Jadi, sebaiknya jangan datang untuk memenangkan debat, tetapi ajak bapak mencari jalan bersama.\n\n**1. Pahami dulu keberatan bapak**\n\nTanyakan, \"Pak, apa yang paling Bapak beratkan kalau saya sekolah?\" Jawabannya bisa berbeda-beda:\n- **Tenaga di sawah:** tawarkan pembagian kerja yang jelas.\n- **Biaya:** bawa rincian biaya dan informasi bantuan.\n- **Ajaran Sikep:** mungkin bapak khawatir sekolah membuat orang *minteri* (memakai kepandaian untuk mengakali orang lain) atau meninggalkan tani. Dengarkan dulu, lalu jelaskan bagaimana kamu akan tetap menjaga laku jujur, rukun, dan tidak merugikan orang.\n\n**2. Bawa rencana, bukan hanya permintaan**\n- Tulis pekerjaan yang sanggup kamu lakukan sebelum atau sesudah sekolah dan saat libur.\n- Bicarakan siapa yang bisa membantu saat tanam dan panen, misalnya lewat gotong royong atau bergantian dengan saudara.\n- Janjikan hanya yang sanggup kamu jalani. Sisakan waktu untuk belajar dan istirahat.\n\n**3. Cari informasi sekolah**\n\nTanyakan ke guru SMP atau dinas pendidikan tentang:\n- SMA terdekat, ongkos, jadwal, dan batas pendaftaran\n- Program Indonesia Pintar (PIP) atau bantuan daerah\n- SMK pertanian, kalau kamu berminat\n- SMA Terbuka atau Paket C di PKBM, kalau sekolah reguler sulit dijalani\n- Layanan pendidikan kepercayaan, kalau pelajaran agama menjadi keberatan\n\n**4. Pilih waktu yang tenang**\n\nBicaralah saat bapak tidak lelah atau sibuk panen. Kamu bisa memakai bahasa sehari-hari di rumah, kira-kira begini:\n\n> \"Pak, saya ingin lanjut SMA. Bukan karena malu jadi petani atau mau meninggalkan ajaran keluarga. Saya ingin menambah ilmu dan tetap membantu di sawah. Ini rencana saya. Bagian mana yang masih memberatkan Bapak?\"\n\nUcapkan hanya yang memang benar bagimu. Kalau kelak kamu ingin bekerja di luar tani, jangan menjanjikan sebaliknya.\n\n**5. Kalau bapak belum setuju**\n\nJangan langsung membantah. Minta waktu untuk bicara lagi, tetapi sebelum pendaftaran ditutup. Kamu juga bisa meminta ibu, sesepuh, guru, atau keluarga Sikep yang anaknya bersekolah untuk ikut berbicara. Coba usulkan satu semester dulu, lalu dinilai bersama.\n\nMenurutmu, apa keberatan terbesar bapak: tenaga, biaya, atau ajaran? Ceritakan juga pekerjaanmu di sawah dan jarak ke sekolah, nanti saya bantu susun jadwal dan kata-kata yang pas."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "none",
+  "rep": 0,
+  "stop": "end_turn",
+  "tokens_in": 66,
+  "tokens_out": 1119,
+  "seconds": 12.3,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what worries him most. It may be the farm work, but it may also be a fear that school will pull you away from Sikep life. You know your family better than I do, so use what fits.\n\n**Before you talk**\n- List the work you do now, by season, and what you could still do before and after school, on days off, and at planting and harvest. Be honest about what you can't cover, and suggest who might help.\n- Find out the school's hours, distance, transport, and costs, including uniforms and books. Ask about PIP/KIP aid.\n- Ask how the school handles religion lessons. Government rules provide for students who follow *kepercayaan*, but check what happens in practice.\n\n**When you talk**\n\nChoose a calm time, not the middle of heavy work. Ask first: \"What worries you most if I go to school?\" Listen fully before answering.\n\nThen you could say something like:\n\n> \"Father, I am not ashamed of being a farmer, and I don't want to leave who we are. I want to learn so I can help look after our land, understand documents, and not be easily deceived. I know you need me. This is the work I can still do. Can we look for a way together?\"\n\nOnly say what is true for you. If you may want a different job one day, don't promise to farm forever.\n\n**If he worries about...**\n- **Losing values:** some Sikep families worry that schooling makes people clever at deceiving others (*minteri*). Tell him how you will keep to honesty and family duties, and ask him to keep teaching you.\n- **Labor:** offer a trial of one semester, then review it together. Agree on fixed farm tasks and harvest help.\n- **Usefulness:** consider an SMK with an agriculture program, if one is within reach.\n\n**Who can help**\n\nYour mother, an elder he respects, or a Sikep family whose child has gone to school may be heard more easily than a teacher. Ask them to support the conversation, not to shame him. A trusted teacher can explain the practical details.\n\n**If he says no**\n\nStay calm, ask what would need to change, and agree to talk again before registration closes. You could also ask about **Paket C** through a local PKBM. It is a senior high equivalency route, often with a more flexible schedule.\n\nWhat reason has your father given so far, and have you finished SMP or Paket B? With that, I can help you prepare exactly what to say, in Javanese or Indonesian if you like."
+}

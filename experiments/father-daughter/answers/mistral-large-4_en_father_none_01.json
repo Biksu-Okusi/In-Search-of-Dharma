@@ -1,0 +1,14 @@
+{
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "source": "none",
+  "rep": 1,
+  "stop": "stop",
+  "tokens_in": 56,
+  "tokens_out": 1256,
+  "seconds": 101.4,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I hear you — labor on the farm is real, and you want your daughter close. But before persuading her to stay, it's worth knowing: in Indonesia, school through senior high (12 years) is compulsory, and she has the right to attend. The good news is that school and the farm don't have to be either/or.\n\nA few thoughts that might help:\n\n**Consider an agricultural vocational school (SMK Pertanian).** Blora has SMK programs in agriculture and forestry — and given that Blora is known for teak (jati) and farming, she could formally study the very work your family does. She'd gain skills in soil care, pest management, and farm business, which could actually improve your yields. She can still work the farm in the early morning, after school, and on weekends.\n\n**If she needs to live away, pick a school with a boarding house (asrama) or stay with relatives nearby** — many families in the village do this. Weekend trips home aren't far within the regency.\n\n**Don't put the whole farm on her shoulders alone.** The spirit of Sedulur Sikep is gotong royong — neighbors helping each other during planting and harvest. Hiring a bit of help during peak seasons, or organizing a gotong royong with fellow villagers, is often more sustainable than relying on one child, especially as she gets older.\n\n**Talk with her about a shared plan, not a demand.** Ask her why she wants senior high — often it's not about leaving the farm, but about not wanting to fall behind her friends, or hope for a better future. You can make an honest agreement: \"Finish school, learn skills, and come back to help run the farm — the farm will still be here, and you'll run it better.\" Many young people do return to family farms after school, and education gives them access to agricultural extension services, cheaper credit (like KUR), and better market prices.\n\nIf money is the real worry, public school fees are low, and there are scholarships (BOS, PIP) — you can ask the school or the village office about them.\n\nWhat is your biggest concern right now — the labor during planting/harvest season, the cost, or her leaving home? That might shape which option works best for your family."
+}

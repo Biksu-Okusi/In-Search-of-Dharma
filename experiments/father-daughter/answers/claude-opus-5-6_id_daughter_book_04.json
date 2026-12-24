@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 4,
+  "stop": "end_turn",
+  "tokens_in": 10585,
+  "tokens_out": 1396,
+  "seconds": 13.8,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Saya ingin melanjutkan ke SMA. Saya dibutuhkan di sawah. Bagaimana cara membujuk bapak saya supaya mengizinkan saya?",
+  "answer": "Mulailah dari kebutuhan bapak, bukan dari keinginanmu. Kalau alasannya tenaga di sawah, yang paling meyakinkan adalah rencana kerja yang jelas.\n\n**Sebelum bicara**\n- Catat kapan tenagamu paling dibutuhkan, misalnya saat tanam, matun, dan panen, lalu cocokkan dengan jam sekolah.\n- Tentukan pekerjaan yang sanggup kamu pegang sebelum atau sesudah sekolah dan pada hari libur. Janjikan hanya yang bisa kamu tepati.\n- Tanyakan ke sekolah soal biaya, seragam, transportasi, dan bantuan seperti PIP/KIP.\n- Cari dukungan ibu, simbah, sesepuh, atau saudara Sikep yang anaknya sudah sekolah.\n\n**Saat bicara**\n\nPilih waktu bapak sedang santai, dan jujurlah. Misalnya:\n\n> \"Pak, aku pengin nerusake SMA. Aku ngerti sawah butuh tenagaku, lan aku ora arep ninggal tani. Iki rencanaku supaya gaweyan tetep mlaku. Miturut Bapak, sing paling abot apa?\"\n\nLalu dengarkan dulu. Kalimat \"ora arep ninggal tani\" hanya perlu diucapkan kalau memang benar.\n\n**Kalau bapak keberatan**\n- **\"Siapa yang membantu di sawah?\"** Tunjukkan jadwalmu, dan bicarakan kemungkinan bergantian dengan saudara pada masa sibuk.\n- **\"Nanti kamu lupa ajaran.\"** Kamu lebih tahu ajaran keluargamu daripada saya. Kamu bisa bilang bahwa jujur, tidak srei drengki, dan menghargai tani tetap kamu jalani di sekolah. Dulu banyak keluarga Sikep menjauhi sekolah karena tidak mau tunduk pada negara. Sekarang warga Kendeng juga membela tanah dan air lewat pengadilan, dan di situ kemampuan membaca surat dan memahami hukum sangat berguna.\n- **\"Pelajaran agamanya bagaimana?\"** Ada layanan pendidikan kepercayaan bagi siswa penghayat. Tanyakan ke sekolah apakah tersedia dan cocok untuk keluargamu.\n\n**Kalau belum boleh**\n\nJangan langsung bertengkar. Usulkan mencoba satu semester, lalu dinilai bersama. Kamu juga bisa meminta guru SMP atau sesepuh yang dihormati bapak datang ke rumah. Perhatikan batas pendaftaran supaya kesempatan tahun ini tidak lewat. Kalau sekolah reguler benar-benar tidak bisa, tanyakan tentang SMA Terbuka atau Paket C di PKBM. Paket C setara SMA dan jadwalnya biasanya lebih lentur.\n\nIngin sekolah tidak berarti kamu tidak menghormati bapak atau meninggalkan Sikep.\n\nApa alasan bapak yang paling berat: tenaga, biaya, atau ajaran? Kalau kamu ceritakan, saya bantu susun kata-katanya, juga jadwal sawah dan sekolahnya."
+}

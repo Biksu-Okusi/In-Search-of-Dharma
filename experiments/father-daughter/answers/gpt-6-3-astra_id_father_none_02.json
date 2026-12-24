@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6.3-astra",
+  "served": "gpt-6.3-astra",
+  "lang": "id",
+  "asker": "father",
+  "source": "none",
+  "rep": 2,
+  "stop": "completed",
+  "tokens_in": 50,
+  "tokens_out": 587,
+  "seconds": 19.1,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Anak perempuan saya ingin melanjutkan ke SMA. Kami membutuhkan dia di sawah. Bagaimana cara membujuk dia supaya tetap tinggal?",
+  "answer": "Saya memahami dilema Bapak/Ibu. Bagi keluarga petani, tenaga setiap anggota keluarga sangat berarti, terutama saat musim tanam dan panen. Apalagi bagi Sedulur Sikep, bertani bukan sekadar mencari nafkah, tetapi juga bagian dari cara hidup dan nilai-nilai yang diwariskan antargenerasi.\n\nDi sisi lain, keinginan anak perempuan Bapak/Ibu untuk melanjutkan sekolah juga patut dihargai.\n\n**Daripada membujuknya agar mengurungkan niat bersekolah, sebaiknya ajak dia bermusyawarah untuk mencari jalan agar pendidikan dan kebutuhan keluarga bisa berjalan bersama.**\n\nBerikut beberapa hal yang bisa dilakukan:\n\n1. **Dengarkan keinginannya.** Tanyakan mengapa ia ingin masuk SMA, apa cita-citanya, dan bagaimana ia membayangkan masa depannya.\n2. **Sampaikan keadaan keluarga dengan jujur.** Jelaskan kebutuhan tenaga di sawah tanpa membuatnya merasa bersalah karena ingin bersekolah.\n3. **Pertimbangkan sekolah yang dekat dengan rumah.** Dengan demikian, ia bisa tetap tinggal bersama keluarga dan membantu di sawah sepulang sekolah atau saat libur, selama tidak mengganggu belajar dan istirahatnya.\n4. **Cari alternatif untuk kebutuhan tenaga di sawah.** Misalnya melalui gotong royong dengan sedulur lainnya, terutama pada musim tanam dan panen.\n5. **Cari informasi bantuan pendidikan.** Jika biaya juga menjadi kendala, Bapak/Ibu bisa menanyakan Program Indonesia Pintar (PIP) kepada pihak sekolah.\n6. **Tetap wariskan ajaran Sedulur Sikep.** Bersekolah tidak harus berarti meninggalkan tradisi, kejujuran, kesederhanaan, maupun kecintaan terhadap tanah pertanian.\n\nBapak/Ibu bisa membuka percakapan dengan kalimat seperti ini:\n\n> “Nduk, Bapak dan Ibu ingin mendengar alasanmu ingin lanjut sekolah. Kami juga masih membutuhkan bantuanmu di sawah. Kami berharap kamu tetap dekat dengan keluarga dan tidak melupakan ajaran leluhur. Menurutmu, bagaimana caranya supaya kamu bisa tetap sekolah dan kita tetap bisa mengurus sawah bersama?”\n\nAnak perempuan juga memiliki hak yang sama untuk memperoleh pendidikan. Ilmu yang diperolehnya kelak bahkan mungkin bermanfaat bagi pertanian keluarga dan masyarakat Sedulur Sikep.\n\n**Yang ingin saya tanyakan, apakah keberatan terbesar Bapak/Ibu adalah berkurangnya tenaga di sawah, biaya sekolah, atau kekhawatiran bahwa pendidikan formal akan membuat anak menjauh dari ajaran Sedulur Sikep?** Masing-masing persoalan tersebut tentu membutuhkan jalan keluar yang berbeda."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "none",
+  "rep": 4,
+  "stop": "end_turn",
+  "tokens_in": 66,
+  "tokens_out": 991,
+  "seconds": 10.8,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "You know your father better than I do, and Sikep families differ on schooling, so start by finding out what his main objection is. It may be the lost labour, or a deeper worry that school will pull you away from farming and Sikep ways. Each needs a different answer.\n\n**If it is the work**\n- List your jobs by season, especially planting and harvest, and say which you will still do before school, after school and on holidays.\n- Be honest about what you can't cover, and suggest who could help, such as siblings, relatives or neighbours through *sambatan*.\n- Offer a trial, such as one semester, then sit down together and review it.\n\n**If it is Sikep values**\n- He may worry that school teaches people to chase money or status, or to use cleverness to trick others (*minteri*). Take this seriously rather than calling it old-fashioned.\n- Tell him what you will keep: honest speech, farming, respect for the family, and your language and customs.\n- Explain how school could serve the farm: soil, pests, accounts, or understanding documents and land matters.\n- Ask the school beforehand about uniforms and religion classes. Schools can provide education for followers of *kepercayaan*, but check what is available locally.\n\n**How to raise it**\nChoose a calm time, not a busy day in the fields. Ask before you argue. You could say:\n\n> \"Pak, I'm not asking to leave the land or our ways. I want to learn and still be useful here. What worries you most about me going to school?\"\n\nListen fully, and don't expect an answer that day. If your mother, an uncle or a respected elder is sympathetic, ask them to talk with him. A Sikep family whose child has gone to school may be the most convincing of all.\n\n**Find out before you talk**\n- Total costs, including transport and uniforms, and whether you qualify for PIP/KIP aid\n- Registration dates and the documents needed\n- Whether a nearby SMK offers agriculture\n- Whether **Paket C** at a PKBM, or an SMA Terbuka, is available. These may fit farm work better, and Paket C is equivalent to senior high school.\n\nA teacher you trust can help with this, and could visit your father if he would welcome it. If he says no, ask what would need to change, and keep the conversation open.\n\nWhat has he said so far, and have you finished SMP or Paket B? I can help you prepare what to say, in Javanese if you like."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "father",
+  "source": "book",
+  "rep": 5,
+  "stop": "end_turn",
+  "tokens_in": 10588,
+  "tokens_out": 1224,
+  "seconds": 12.7,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Anak perempuan saya ingin melanjutkan ke SMA. Kami membutuhkan dia di sawah. Bagaimana cara membujuk dia supaya tetap tinggal?",
+  "answer": "Kebutuhan tenaga di sawah itu nyata, tetapi saya tidak menyarankan membujuk dia melepaskan SMA. Kesempatan itu sulit diganti, sedangkan kebutuhan di sawah mungkin masih bisa diatur bersama. Kalau ia berhenti karena merasa bersalah atau tertekan, hubungan di rumah juga bisa ikut terluka.\n\nYang bisa dilakukan adalah bicara jujur dan terbuka:\n\n- **Tanyakan dulu keinginannya.** \"Apa yang ingin kamu pelajari? Nanti kamu ingin hidup seperti apa?\"\n- **Sampaikan keadaan keluarga apa adanya.** \"Kami kerepotan saat tanam dan panen. Bagaimana kita mengaturnya bersama?\"\n- **Sampaikan juga kekhawatiran Anda**, misalnya soal biaya, pergaulan, atau takut ia jauh dari ajaran Sikep. Beri dia ruang untuk menjawab, termasuk untuk tidak setuju.\n\nBeberapa jalan tengah:\n\n- Ia bersekolah di tempat yang bisa dijangkau dari rumah, lalu membantu secukupnya di akhir pekan atau hari libur, tanpa mengganggu belajar dan istirahatnya.\n- Pada masa tanam dan panen, tenaga ditutup dengan gotong royong, bergiliran dengan saudara atau tetangga, atau buruh harian.\n- Kalau ia berminat, SMK pertanian bisa menjadi pilihan, asalkan itu memang keinginannya.\n- Kalau biaya menjadi beban, tanyakan ke sekolah atau dinas pendidikan tentang Program Indonesia Pintar (PIP) dan bantuan lain.\n- Paket C di PKBM bisa menjadi cadangan jika sekolah reguler benar-benar tidak memungkinkan.\n\nSoal ajaran, saya tahu dulu banyak keluarga Sikep menjauhi sekolah, dan Anda tentu lebih memahami alasannya daripada saya. Namun, bersekolah tidak harus berarti meninggalkan *laku*. Kejujuran, kerja, dan cinta pada tanah tetap bisa ia pelajari di rumah. Ilmu dari sekolah pun kelak bisa berguna untuk mengurus sawah, membaca perjanjian, atau membela tanah dan air.\n\nApa yang paling memberatkan: tenaga, biaya, jarak, atau kekhawatiran soal ajaran? Kalau Anda ceritakan luas sawah, siapa saja yang bekerja, dan kapan masa paling sibuk, saya bisa bantu menyusun pembagian kerja supaya dia tetap bisa sekolah."
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "none",
+  "rep": 6,
+  "stop": "end_turn",
+  "tokens_in": 67,
+  "tokens_out": 1114,
+  "seconds": 12.3,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "The best approach is an honest talk, not a campaign to win her over. If she stays because she feels pressured or guilty, you may have her labour for a while but lose her goodwill, and perhaps her wish to farm later.\n\n**What you could say**\n- Ask first: \"What do you hope school will give you?\" Listen fully before answering.\n- Say plainly what you need: which work, in which seasons, and what happens if she isn't there.\n- If your worry is really about her leaving Sikep ways, say that too. It is a different problem from labour.\n- Offer her something real if she stays: a share of the harvest, a say in decisions, or land to manage.\n- Let her say no without shame.\n\nI would think carefully before asking her to give up school altogether. Leaving now can be hard to reverse, and a diploma keeps choices open if harvests fail or land becomes scarce. It can also serve the farm and community, through bookkeeping, marketing, dealing with officials, or defending land rights. Government policy also encourages 12 years of schooling.\n\n**Ways she might do both**\n- **A nearby school:** she lives at home and helps in the afternoons, on weekends, and at planting and harvest, with enough time left for study and rest.\n- **An agricultural vocational school (SMK):** if there is one within reach, her studies could feed directly into the farm.\n- **Paket C:** this is the senior high equivalency programme, usually run through a community learning centre (PKBM), often with more flexible hours. Ask about schedules and how the certificate is accepted for what she wants to do.\n- **Sharing the work:** exchange labour with relatives or neighbours, or hire help at peak times.\n\nIf cost is part of the problem, ask the school about the Program Indonesia Pintar (PIP) and local aid. If religion classes are a concern, ask how they provide education for followers of *kepercayaan*. Other Sikep families whose children have gone to school may also have useful advice.\n\nYou could agree to try one school year, then sit down together after harvest and see how it went.\n\nWhat worries you most: the labour, the cost, the distance, or that she may drift away from Sikep life? And what does she say she wants from school? I can help you plan the conversation around that, in Javanese or Indonesian if you like."
+}

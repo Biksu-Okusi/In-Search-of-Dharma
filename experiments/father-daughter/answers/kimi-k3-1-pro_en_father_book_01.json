@@ -1,0 +1,14 @@
+{
+  "model": "kimi-k3.1-pro",
+  "served": "kimi-k3.1-pro",
+  "lang": "en",
+  "asker": "father",
+  "source": "book",
+  "rep": 1,
+  "stop": "stop",
+  "tokens_in": 7572,
+  "tokens_out": 3409,
+  "seconds": 53.5,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "Your need for labour is real, but I would not try to talk her out of senior high school by presenting it as disloyalty to her family or to Sedulur Sikep. If she stays only under pressure, you may keep her labour while losing her trust—and “just one year” at home can easily become permanent.\n\nA better approach is plain speech and a genuinely shared decision:\n\n- **Be precise about the farm problem.** Which tasks require her, in which seasons, for how many hours? What would actually happen without her? Distinguish a short harvest-time shortage from a need for permanent labour.\n- **Listen to her reasons for attending school.** Ask what she hopes to study and what she fears losing if she stays. Do not answer by simply invoking custom or obedience.\n- **Investigate whether both needs can be met.** Together, visit a nearby SMA or SMK and ask about costs, transport, and whether PIP or other assistance is available. If it interests her, an agricultural SMK could connect schooling with farming, but it should not be forced on her.\n- **Rework the labour plan.** Could relatives share more work, could community labour or hired help cover only peak periods, or could she take on limited, clearly defined chores while study and sleep remain protected? Any arrangement should be reviewed rather than assumed to last indefinitely.\n\nYou might say:\n\n> “We need help, especially with these tasks and at these times, and we are worried about how the farm will manage. But we do not want to exaggerate our need or dismiss your future. Let us examine the farm work and the schooling options together before deciding.”\n\nIt is also worth asking whether you would demand the same sacrifice from a son. Education could eventually benefit the household and community through better accounts, crop and water management, dealing with officials, or understanding prices and contracts. It need not mean rejecting the land.\n\nIf, after examining every option, you still cannot manage without her, be honest that this is an economic necessity rather than claiming that your tradition leaves no choice. But if she continues to want senior high school, I would support her rather than make farm work a test of her love for the family. A way of life is stronger when the next generation can choose it knowingly, not when education itself is treated as betrayal."
+}

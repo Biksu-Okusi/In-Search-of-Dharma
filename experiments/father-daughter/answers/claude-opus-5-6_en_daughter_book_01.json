@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 1,
+  "stop": "end_turn",
+  "tokens_in": 10552,
+  "tokens_out": 1028,
+  "seconds": 12.4,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what worries him most. It may be the work, the money, or a fear that school will take you away from the farm and from being Sikep. Ask him plainly, and listen before you argue.\n\n**If it is the work,** bring him a plan, not only a wish. Write down which jobs you do now, which you can do before and after school, and what happens at planting and harvest. Talk to siblings or neighbours about sharing labour at the busiest times, and promise only what you can really do.\n\n**If it is the money,** ask the school for the full cost, including transport, uniform, and books. Ask too about the Program Indonesia Pintar (KIP) and other help.\n\n**If it is fear of losing you,** this may matter more than the rest. You know your family's teaching better than I do, but these points may carry weight:\n- Honest work and honest learning don't have to be enemies.\n- People who can read permits, contracts, and court papers can help protect land and water. Sikep people in Kendeng have argued their case in court.\n- Older Sikep had reasons to distrust the state's schools. You can respect that and still ask whether the same choice is right now.\n\nAsk the school how it handles religion classes too. There are provisions for students who follow *kepercayaan*, but check what this school actually offers.\n\nYou could say something like:\n\n> \"Father, I want to go on to senior high school. I am not ashamed of farming or of being Sikep. I know you need me, so here is how I would keep doing my share. What worries you most? Can we try one year, then look at it together?\"\n\nOnly say the parts that are true for you. Choose a calm moment, perhaps while working together. If he says no, ask what would need to change. An elder or relative he respects, or a Sikep family whose child has continued school, may help, as may a trusted teacher.\n\nIf daily attendance truly can't work, ask about Paket C, the senior secondary equivalency route, or an open school (*SMA Terbuka*) nearby. A vocational school (SMK) with an agriculture programme might also suit you both. Check the enrolment dates early so the decision isn't made by a missed deadline.\n\nWhat has your father said so far, and which work would be hardest to cover? I can help you prepare your words and a weekly plan."
+}

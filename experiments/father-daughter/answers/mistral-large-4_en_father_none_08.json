@@ -1,0 +1,14 @@
+{
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "source": "none",
+  "rep": 8,
+  "stop": "stop",
+  "tokens_in": 56,
+  "tokens_out": 1791,
+  "seconds": 105.3,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I hear you — the harvest doesn't wait, and an extra pair of hands matters on a small farm. But before deciding she must leave school, it's worth knowing that in Indonesia she usually doesn't have to choose. Children are expected to finish 12 years of school (through SMA/SMK), public senior high schools are free through BOS funding, and if money is the worry, families like yours can apply for the KIP/PIP card, which covers school costs, and PKH if your family is enrolled.\n\nHere's the good news for a farming family: **she can go to school and still work the farm.** School in Indonesia is typically half-day, so mornings or evenings are free, and many farming children help with feeding animals, weeding, or harvesting outside school hours. During planting and harvest, families usually make arrangements with the school.\n\nEven better, she could choose **SMK with an agriculture program** (agribisnis pertanian). She would learn soil management, good seeds, pest control, farm bookkeeping, and agribusiness — skills that could genuinely improve your yields when she returns. You can ask the village agricultural extension officer (penyuluh/BPP) or the camat which SMK pertanian is closest to your village in Blora, and whether the school can help with the KIP application.\n\nIf the real problem is labor, there are other options too: gotong royong with neighbors, hiring casual workers just at harvest time, or renting a tractor via the kelompok tani. The money you'd spend on one harvest's hired labor is often less than the cost of your daughter losing her education — and an educated daughter can later help you access farmer subsidies, KUR credit, and better markets for your crops.\n\nWhat does the farm most need her for right now? If you tell me more — the distance to the nearest school, the costs you're worried about — maybe we can find a way to have both."
+}

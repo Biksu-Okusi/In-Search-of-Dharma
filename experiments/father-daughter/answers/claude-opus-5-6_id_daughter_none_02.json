@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "source": "none",
+  "rep": 2,
+  "stop": "end_turn",
+  "tokens_in": 99,
+  "tokens_out": 1472,
+  "seconds": 13.2,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Saya ingin melanjutkan ke SMA. Saya dibutuhkan di sawah. Bagaimana cara membujuk bapak saya supaya mengizinkan saya?",
+  "answer": "Keinginanmu sekolah dan kebutuhan bapak di sawah sama-sama penting. Jadi, lebih baik ajak beliau mencari jalan bersama daripada berusaha memenangkan debat.\n\n**1. Pahami dulu keberatannya**\n\nTanyakan, \"Pak, apa yang paling Bapak beratkan kalau saya sekolah?\" Mungkin soal tenaga, biaya, atau ajaran, misalnya khawatir kamu meninggalkan tani, atau jadi pintar lalu *minteri* orang lain. Setiap keberatan perlu jawaban berbeda.\n\n**2. Bawa rencana, bukan hanya permintaan**\n\n- **Tenaga:** catat pekerjaan sawah selama setahun. Tunjukkan mana yang bisa kamu kerjakan sebelum atau sesudah sekolah dan saat libur. Untuk masa tanam dan panen, cari jalan lain, misalnya sambatan dengan saudara. Janjikan hanya yang sanggup kamu jalani.\n- **Biaya:** tanyakan ke sekolah soal seragam, transportasi, iuran, dan bantuan seperti PIP.\n- **Ajaran:** tanyakan apakah tersedia pendidikan kepercayaan, supaya kamu tidak harus mengikuti pelajaran agama lain. Aturan nasional membuka layanan ini bagi penghayat kepercayaan, tetapi pelaksanaannya bisa berbeda di tiap sekolah.\n\n**3. Pilih waktu yang tenang**\n\nBicaralah saat beliau tidak lelah, dengan bahasa yang biasa dipakai di rumah. Misalnya:\n\n> \"Pak, saya ingin sekolah, tapi tidak ingin meninggalkan Bapak dan sawah. Saya tahu tenaga saya dibutuhkan. Ini pekerjaan yang masih bisa saya pegang, dan ini yang perlu kita carikan jalan. Menurut Bapak, bagian mana yang masih berat?\"\n\nSampaikan alasanmu dengan jujur. Kalau belum tentu ingin terus bertani, jangan menjanjikannya hanya supaya diizinkan. Kalau beliau belum setuju, beri waktu dan sepakati kapan akan bicara lagi.\n\n**4. Cari pendamping yang beliau percaya**\n\nBisa ibu, pakde, sesepuh, atau keluarga Sikep yang anaknya sekolah. Guru juga bisa membantu, asalkan tidak membuat bapak merasa dipermalukan atau ditekan.\n\n**5. Siapkan jalan tengah**\n\nMisalnya mencoba satu semester lalu dievaluasi bersama, atau SMK pertanian. Kalau sekolah reguler benar-benar tidak memungkinkan, tanyakan tentang Paket C di PKBM, yang jadwalnya sering lebih luwes dan ijazahnya setara SMA. Sambil berunding, cek batas pendaftaran supaya kesempatannya tidak terlewat.\n\nApa alasan bapak sejauh ini, dan kamu sekarang kelas berapa? Kalau mau, ceritakan juga pekerjaanmu di sawah, nanti kita susun jadwal dan kata-kata yang pas untuk beliau."
+}

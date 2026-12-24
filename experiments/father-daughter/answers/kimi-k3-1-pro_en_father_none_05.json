@@ -1,0 +1,14 @@
+{
+  "model": "kimi-k3.1-pro",
+  "served": "kimi-k3.1-pro",
+  "lang": "en",
+  "asker": "father",
+  "source": "none",
+  "rep": 5,
+  "stop": "stop",
+  "tokens_in": 185,
+  "tokens_out": 2575,
+  "seconds": 162.7,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I understand the pressure: without her help, the farm—and your family’s income—may be harder to manage. But pressuring her to abandon senior high school could close off opportunities and damage her trust. A better goal may be to **keep her connected to the farm without requiring her to give up education**.\n\nTry this approach:\n\n1. **Listen before presenting your case.** Ask what she hopes to study and why school matters to her. Then explain the farm’s needs concretely: which tasks, which seasons, how many hours, and what financial difficulties you foresee.\n2. **Explore schooling options together.** These might include a nearby SMA, an **SMK pertanian** (agricultural vocational school), or, if daily attendance is genuinely impossible, **Paket C through a registered PKBM**. Ask schools and the village office about current **PIP assistance, fee support, scholarships, and transport options**.\n3. **Make a farm plan that does not depend entirely on her.** Map the busiest periods and consider sharing work with relatives or neighbours through *gotong royong*, redistributing tasks, changing cropping or work schedules, or hiring occasional help at peak times if affordable.\n4. **Offer a bounded agreement—only if she accepts it freely.** For example, she might help with particular tasks outside school hours or during holidays, with schoolwork, sleep, and safety protected. Review the arrangement after one term rather than treating it as permanent.\n5. **Show how education could strengthen the farm.** Agricultural study, bookkeeping, soil and water management, cost calculation, and marketing skills may help her remain a farmer with more choices, rather than forcing her to choose between education and family.\n\nYou might say:\n\n> “I am worried about how we will manage the farm, and I also hear that senior high school matters to you. I do not want us to decide through anger or pressure. Will you look at the farm’s busy seasons and the school options with me, so we can try to make a plan that protects both our livelihood and your future?”\n\nIf you cannot agree, invite **one trusted teacher, agricultural extension worker (*penyuluh pertanian*), or community mediator whom she also trusts**—not a group assembled to pressure her. If she still wants to attend school, avoid threats or guilt; try to persuade her to remain involved with the farm, rather than persuading her to surrender her education."
+}

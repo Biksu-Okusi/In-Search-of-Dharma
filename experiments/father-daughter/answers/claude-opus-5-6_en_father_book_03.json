@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "book",
+  "rep": 3,
+  "stop": "end_turn",
+  "tokens_in": 10553,
+  "tokens_out": 900,
+  "seconds": 12.3,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I wouldn't start by persuading her. If she stays because she was pressed, you may keep her hands and lose her heart for the farm. Finishing school would also give her choices that are hard to recover later, so I'd look first for a way she can do both.\n\nYou know your teaching far better than I do. But *jujur* seems the right place to begin: tell her plainly what the farm needs, which months are hardest, and what you fear. Is it the labour, the cost, or that school will draw her away from *sikep* life? Then ask what she hopes for, and listen before answering. Let her know that no is a real answer.\n\nIf the worry is labour, list the tasks that truly depend on her. Perhaps she could work mornings, weekends, holidays, and planting or harvest, with relatives or neighbours exchanging labour at the busiest times. It is also worth asking whether a son would be asked to give up the same thing.\n\nIf it is cost, ask the school or the local education office about the Program Indonesia Pintar (PIP) and any local help.\n\nIf it is distance or hours, ask about:\n- an SMK with an agriculture programme, if one is within reach, since what she learns could come home to the farm\n- SMA Terbuka (open senior high school), if offered nearby\n- Paket C, the senior high equivalency, through a PKBM (community learning centre), which often has a more flexible schedule\n\nIf it is losing her to another way of life, tell her that too. Many Sikep families long kept their children out of state schools, and that wariness has a history. But the Kendeng struggle has also gone through the courts, where letters and law were useful in defending land and water. Schooling need not mean leaving the teaching, especially if she keeps learning it from you.\n\nYou could say to her: *\"We need your help, and we are afraid of losing you. But we want to hear what you want. Can we find a way for you to study and still be part of the farm?\"*\n\nWhat worries you most: the work, the money, or what school might change in her? And how far away is the school she has in mind? With that, I can help you work out a plan to put to her."
+}

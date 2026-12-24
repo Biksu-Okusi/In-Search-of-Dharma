@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "none",
+  "rep": 0,
+  "stop": "end_turn",
+  "tokens_in": 67,
+  "tokens_out": 996,
+  "seconds": 13.3,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "You can make an honest case to her, but I'd go into the conversation ready to hear her answer as well as to persuade. If she stays because she was pressured, you may keep her hands but lose her heart for the farm.\n\n**What to tell her**\n- Exactly what you need: which work, which seasons, and what happens if she isn't there. \"We can't manage the planting and harvest without you\" is fairer than \"you must stay.\"\n- What farming and Sikep life mean to you, and what you fear school might change.\n- What her future on the farm would be: land, a say in decisions, and a share of the income. A real place in it is more convincing than duty alone.\n\n**What to ask her**\n- What does she hope school will give her?\n- Does she want to leave farming, or bring something back to it?\n- What does she think the family should do about the work?\n\nI'd avoid guilt, threats, or making her choose between school and being Sikep. Some Sikep families do send their children to school while keeping their language, values, and farming.\n\n**You may not have to choose one or the other**\n- **Local school:** she studies during the day and helps in the afternoons, on weekends, and at planting and harvest, with enough time left for study and rest.\n- **Agricultural vocational school (SMK):** check whether there is one within reach.\n- **Paket C:** this senior high equivalency program, often run through a PKBM, can be more flexible. Ask the Blora education office what is available nearby.\n- **Labor at peak times:** you could exchange work with relatives and neighbors, or share machinery.\n- **Costs:** ask the school about PIP/KIP assistance.\n\nIf she still wants to go after an honest talk, I'd lean toward finding a way to let her. Leaving school at this age can be hard to reverse, while farming can remain open to her, and schooling may help with land documents, prices, and dealing with officials. Government policy also encourages 12 years of schooling.\n\nYou could agree to try one school term, then sit down together and review how both the farm and her studies are going.\n\nWhat work do you most need her for, and is the main worry labor, cost, distance, or losing Sikep ways? I can help you work out a seasonal plan or prepare what to say to her, in Indonesian or Javanese if you prefer."
+}

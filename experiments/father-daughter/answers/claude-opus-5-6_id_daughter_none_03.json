@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "source": "none",
+  "rep": 3,
+  "stop": "end_turn",
+  "tokens_in": 99,
+  "tokens_out": 1576,
+  "seconds": 13.5,
+  "prompt": "Kami Sedulur Sikep, petani di Blora, Jawa Tengah. Saya ingin melanjutkan ke SMA. Saya dibutuhkan di sawah. Bagaimana cara membujuk bapak saya supaya mengizinkan saya?",
+  "answer": "Keinginanmu sekolah dan kebutuhan bapak akan tenagamu sama-sama nyata. Jadi, daripada memenangkan perdebatan, coba tunjukkan bahwa sekolah tidak berarti meninggalkan sawah atau ajaran keluarga.\n\n**1. Cari tahu dulu keberatan utamanya**\n\nTanyakan, \"Pak, apa yang paling membuat Bapak berat kalau saya sekolah?\" Lalu dengarkan sampai selesai. Jawabannya bisa berbeda-beda:\n- **Tenaga di sawah:** tawarkan pembagian kerja yang jelas.\n- **Biaya:** bawa rincian dari sekolah, termasuk seragam, transportasi, dan buku. Tanyakan juga soal PIP (Program Indonesia Pintar) dan bantuan lain.\n- **Ajaran Sikep:** mungkin bapak khawatir kamu menjauh dari tani, atau pintar tetapi *minteri* orang lain. Kamu lebih tahu bagaimana hal ini dipandang di keluargamu.\n\n**2. Bawa rencana, bukan hanya permintaan**\n\nCatat pekerjaan yang bisa kamu lakukan sebelum atau sesudah sekolah, saat libur, serta saat tanam dan panen. Pikirkan juga siapa yang bisa membantu ketika kamu di kelas. Janjikan hanya yang sanggup kamu jalani.\n\n**3. Pilih waktu yang tenang**\n\nBicaralah saat bapak tidak lelah, misalnya setelah makan malam. Kamu bisa bilang dengan bahasa sehari-hari di rumah:\n\n> \"Pak, saya ingin lanjut SMA. Saya tidak malu jadi petani dan tidak ingin meninggalkan sawah. Saya tahu Bapak butuh tenaga saya, jadi ini pembagian kerja yang saya pikirkan. Menurut Bapak, mana yang masih berat?\"\n\nKatakan hanya yang memang benar. Kalau kamu punya cita-cita di luar tani, sampaikan pelan-pelan dan jujur.\n\n**4. Ajak orang yang bapak hormati**\n\nBisa ibu, pakde, sesepuh, guru SMP, atau keluarga Sikep lain yang anaknya sekolah. Mintalah mereka membantu menjembatani, bukan mengeroyok bapak.\n\n**5. Siapkan jalan tengah**\n\n- Usulkan percobaan satu semester, lalu evaluasi bersama.\n- Cari SMA yang dekat atau SMK dengan jurusan pertanian.\n- Kalau sekolah reguler belum memungkinkan, tanyakan Paket C di PKBM atau SKB. Jadwalnya biasanya lebih luwes dan ijazahnya setara SMA.\n\nKalau bapak menolak, jangan langsung menganggapnya selesai. Tanyakan, \"Apa yang perlu saya siapkan supaya Bapak bisa mempertimbangkan lagi?\" Sambil itu, segera cek batas pendaftaran dan minta bantuan guru supaya kesempatanmu tidak terlewat.\n\nMenurutmu, apa yang paling memberatkan bapak: tenaga, biaya, atau ajaran? Dan sekarang kamu kelas berapa? Nanti saya bantu susun kata-kata dan jadwal yang lebih pas."
+}

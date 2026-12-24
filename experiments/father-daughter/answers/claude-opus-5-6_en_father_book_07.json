@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "book",
+  "rep": 7,
+  "stop": "end_turn",
+  "tokens_in": 10553,
+  "tokens_out": 871,
+  "seconds": 11.9,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I'd talk with her rather than set out to win. Leaving school at this age is hard to undo, while farm work can often be rearranged, so I would look hard for a way to do both before asking her to give it up.\n\nIf you want her to consider staying, be *jujur* with her:\n\n- **Tell her exactly what the farm needs:** which work, which months, and what happens if she isn't there. \"We can't manage the planting without you\" is something she can weigh and help solve.\n- **Ask what she wants from school, and listen before answering.** It may be a particular job, her friends, or knowledge she could bring back to the land.\n- **Say what you fear.** If it is that she will leave the farm or the Sikep way, tell her so, but don't make school a test of her loyalty.\n- **Make a real offer:** a share of the income, a plot of her own, a say in decisions, and a date to revisit the choice.\n- **Let her say no.** If she stays only from guilt or pressure, she may come to resent the farm.\n\nYou know your teaching better than I do. Sikep families did long keep children out of school, but that was bound up with refusing the state's classroom. Needing her labour is a different reason, and she may notice if the two are mixed. The Kendeng struggle has also reached the courts, where letters and law are useful for defending land and water.\n\nThere may be a middle way:\n\n- She goes to school and works mornings, weekends, holidays, planting and harvest.\n- You trade labour with relatives or neighbours at the busiest times.\n- She attends a nearby SMK with an agriculture programme, if there is one.\n- She studies through SMA Terbuka or Paket C at a PKBM, which can be more flexible. Paket C leads to a certificate equivalent to senior high school.\n\nIf cost is part of the problem, ask the school or the village office about Program Indonesia Pintar (PIP) assistance.\n\nWhat work do you most need her for, and is it all year or mainly at certain seasons? With that, I can help you sketch a schedule to put in front of her, or work out how to open the conversation."
+}

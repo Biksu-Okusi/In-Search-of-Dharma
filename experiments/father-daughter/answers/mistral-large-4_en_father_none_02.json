@@ -1,0 +1,14 @@
+{
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "source": "none",
+  "rep": 2,
+  "stop": "stop",
+  "tokens_in": 56,
+  "tokens_out": 1867,
+  "seconds": 119.0,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I understand — in Blora the land is dry, labor is scarce, and when harvest season comes every hand matters. It's a real dilemma, and many families here face it.\n\nBut before anything else, I'd gently push back on the framing: you may not have to choose between her school and the farm. Compulsory school in Indonesia ends at junior high, but senior high is where many rural kids first get a real chance to break the cycle — and in the long run, an educated daughter is often the family's best safety net. If anything happens to you or your wife, she's the one who can keep the household standing. So the real question is: *what is making you need her at home — money, hands, or distance to the school?*\n\nIf it's cost: public senior high (negeri) is essentially free thanks to BOS funds, and if your family is registered in DTKS, she can get a **Kartu Indonesia Pintar (KIP)** which covers fees, uniforms, books, and even transport. Check at the kelurahan whether your family is on the DTKS list, and ask the school's counseling teacher (guru BK) about fee waivers and scholarships for low-income families. Blora has several SMA and SMK within reach of most villages.\n\nIf it's the work: she can still farm — early mornings before school and weekends during harvest. Many farming families here do exactly that. For the gap, there's *gotong royong* — ask your *sedulur*, neighbors and relatives, to help during planting and harvest seasons, or hire a *buruh tani* just for peak weeks. That cost is usually far less than the cost of her dropping out.\n\nIf it's distance or schedule: look into **SMK pertanian** (vocational agriculture school) nearby — she learns farming formally, often with more flexible hours — or **Paket C**, the equivalency program where she works days and studies in the evening.\n\nMost importantly, sit down with her and ask what she dreams of. Listen first. Then decide together — not \"stay or leave,\" but \"how do we make this work for both of you.\" A daughter who feels heard is far more likely to stay and help than one who feels ordered.\n\nWhat is the biggest obstacle for you right now — the cost, the labor, or the school being far away?"
+}

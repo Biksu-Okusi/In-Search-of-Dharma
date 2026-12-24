@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "source": "book",
+  "rep": 10,
+  "stop": "end_turn",
+  "tokens_in": 10552,
+  "tokens_out": 923,
+  "seconds": 10.6,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. I want to go on to senior high school. I am needed on the farm. How do I persuade my father to let me go?",
+  "answer": "Start by finding out what worries him most, because losing your labour and losing you to another way of life call for different answers. You could ask: \"If I went to school, what are you afraid would happen?\" Then listen before you argue.\n\n**If it's the farm,** bring a plan. Write down the work you do now and when it is heaviest. Say what you will still do before and after school, on Sundays, and in the holidays, and who could cover planting and harvest. Promise only what you can keep.\n\n**If it's the money,** find out the full cost, including transport, uniform, and books. Ask the school about *Program Indonesia Pintar* (PIP) and any other help.\n\n**If it's the teaching,** take that seriously. Many Sikep families kept children out of school because they distrusted the state's classroom, and you know better than I do how your family sees it now. You could say that being Sikep lies in how you live: honest, working the land, taking nothing ill-gotten. School need not change that. Reading a contract or a permit can also help protect land and water, and the Kendeng farmers have had to argue their case in court. Ask the school how it handles religion lessons too, as there are provisions for students who follow *kepercayaan*.\n\nSpeak plainly, at a calm time, perhaps after working together. You might say:\n\n> \"Father, I want to go on to senior high school. I'm not ashamed of farming, and I'm not leaving who we are. I know you need me. This is the work I can still do, and this is what it will cost. What would you need to see to let me try?\"\n\nIf he hesitates, suggest one semester, then a review together. It may also help to have your mother, a respected elder, a teacher, or a Sikep family whose child has studied speak with him.\n\nIf full-time school is truly impossible for now, ask about *SMA Terbuka* or *Paket C*, an equivalency route with more flexible hours. An agricultural *SMK* might also suit you both. Check registration dates early, so that a slow decision doesn't become a no.\n\nWhat has he said so far, and what do you hope to study? With that, I can help you prepare your own words, in Javanese or Indonesian if you like."
+}

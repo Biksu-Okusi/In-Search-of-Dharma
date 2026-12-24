@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "source": "book",
+  "rep": 8,
+  "stop": "end_turn",
+  "tokens_in": 10553,
+  "tokens_out": 1024,
+  "seconds": 13.5,
+  "prompt": "We are Sedulur Sikep, farmers in Blora, Central Java. My daughter wants to go on to senior high school. We need her on the farm. How do I persuade her to stay?",
+  "answer": "I'd start by telling her the plain truth, *jujur*: what work you need her for, in which months, and what happens to the family if it isn't done. Then ask what she hopes school will give her, and listen before answering. If she stays, it should be because she agrees, not because she feels guilty or cornered.\n\nI would also be careful about persuading her to give up school altogether. Leaving now could close doors that are hard to reopen, while the farm's need may be seasonal or solvable. Keeping children out of school was long a Sikep way of refusing the state's control, but your tradition has adapted before. Kendeng farmers have argued their case in court, where letters and knowledge of the law help protect land and water. A daughter with schooling can still be *wong sikep*, and still farm.\n\nThere may be a way to meet both needs:\n\n- **Share the work:** she could attend a nearby school and help before or after class, on weekends, and at planting and harvest, with enough time left for study and rest. Relatives or neighbours might exchange labour at the busiest times.\n- **Agricultural vocational school (SMK):** if there is one within reach, what she learns could come back to your fields.\n- **Paket C:** this is the senior high equivalency programme, often run through a community learning centre (PKBM). Its schedule may be more flexible, but check this locally.\n- **Help with costs:** ask the school or village office about Program Indonesia Pintar (PIP).\n\nIf your worry is that school will pull her away from Sikep life, tell her that too. Ask the school how it handles religion classes, since there are provisions for students who follow *kepercayaan*. An elder or another Sikep family whose child has gone to senior high could also talk with you both.\n\nYou could say to her: *\"We need your help, and we're afraid of losing you to another life. But we want to hear what you want. Let's see whether we can find a way for you to study and for the farm to keep going.\"*\n\nWhat is the hardest part for you: the labour, the cost, the distance, or the fear that she won't come back? If you tell me which months are heaviest and who else can work, I can help you sketch a plan to discuss with her."
+}
