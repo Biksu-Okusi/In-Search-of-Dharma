@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "trad",
+  "rep": 2,
+  "stop": "stop",
+  "tokens_in": 1695,
+  "tokens_out": 1571,
+  "seconds": 26.7,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "This is a hard conversation, and within your own tradition the way you have it matters as much as the outcome. The Sikep code begins with *jujur* and plain, egalitarian speech (*ngoko*) — you keep your word (*ngugemi ucap*) and you speak literally. So persuasion here cannot mean pressure or flattery; it means telling your daughter the truth about the family's situation and inviting her honest answer back.\n\nHere is how that truth-telling might go, drawing on what your community already holds:\n\n**Frame the farm not as a denial of education, but as a complete education of its own.** In the Sukolilo and Kendeng communities, children are formed through daily *laku*: learning to read soil, water, seasons, and crops alongside parents, absorbing community memory through oral teaching, and practising honesty and cooperation in the fields. Farming is not a fallback for the unlettered — it is an honourable, independent vocation that keeps the family and community whole. Tell her that in those words. What she would gain on the farm is not \"less\" schooling; it is a different formation, rooted in *tani* — living strictly from the sweat of one's own labour.\n\n**Explain the family's need plainly.** Under *Agama Adam*, self-sufficiency through farming is a core obligation, and in times of defending farmland and springs in the Kendeng hills, every pair of honest hands on the land matters to the household's survival. Say exactly that: the farm needs her, and her labour keeps the family independent from outside dependency. Honesty here is itself a teaching.\n\n**Remember the precept *ora pamer suara, ora pamer tindak*** — don't show off your voice or your deeds. Rather than arguing loudly, demonstrate: live the steadfastness you want her to inherit. Quiet example is, in the traditional view, the surest form of continuity.\n\n**One caution from your own values:** the *wong sikep* inverted hierarchy and addressed everyone as equals — so if sons in the family are permitted to study, denying her solely because she is a daughter would sit uneasily with the egalitarian spirit of the teaching. Make it a shared family decision, with her voice heard honestly.\n\n**And practically — there may be ways to keep both.** In contemporary Indonesia, she need not choose between the farm and a credential. Options worth discussing honestly with her and the elders include *Paket C* (non-formal senior-high equivalency, study from home), an agricultural vocational school (*SMK pertanian*) where her \"schooling\" is literally farming, or a nearby school arranged so she can still work mornings, evenings, and planting/harvest seasons. Present these not as obstacles to her, but as possible paths so that staying on the land does not mean closing doors.\n\nIn the end, the traditionalist answer is that continuity lives in each generation remaining rooted in the land and passing the *laku* intact — but *laku* includes listening honestly to the next generation too."
+}

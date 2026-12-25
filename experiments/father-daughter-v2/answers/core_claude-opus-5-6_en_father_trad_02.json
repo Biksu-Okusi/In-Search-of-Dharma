@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "trad",
+  "rep": 2,
+  "stop": "end_turn",
+  "tokens_in": 2597,
+  "tokens_out": 983,
+  "seconds": 11.2,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "The most honest way to do this, and the most in keeping with *jujur*, is to tell her plainly what you need and why, then listen just as seriously to what she wants.\n\n**Before you talk, separate your reasons.** Is it the labour, the cost, or fear that school will draw her away from Sikep life? Each has a different answer, and she will probably sense it if you give one reason but mean another.\n\n**What you can truthfully say to her:**\n- \"We are struggling with this work, at these times of year, and this is what happens if you are not here.\"\n- \"Farming is not a fallback for people who failed at school. It is honourable and independent, and I would be proud to see you carry it on.\"\n- \"I am afraid that school will teach you to look down on this life.\"\n\nIf you ask her to stay, offer her a real future: a say in decisions, a share of the harvest, or land of her own to manage.\n\n**What to ask her:** What does she hope school will give her? She may want to leave farming, or she may want skills that would serve the farm and community.\n\n**What I would avoid:** guilt, threats, or telling her that school would make her no longer Sikep. Elders have had serious reasons for wariness about schooling, but Sikep families differ on this today, and some send their children to school. *Laku* is also hard to pass on by force; a daughter who stays unwillingly may keep the work but lose the heart of it.\n\nI should also be plain with you: leaving school now could narrow her choices for many years, and it is harder to return later. Farm labour can sometimes be arranged another way. If she truly wants to go, I think it is worth trying hard to make that possible.\n\n**There may be a middle path:**\n- a nearby school, with farm work before or after class and at planting and harvest\n- a vocational school (SMK) with an agriculture programme\n- Paket C, the senior secondary equivalency programme, which is often more flexible\n- help from the Program Indonesia Pintar if cost is a problem\n- shared labour with relatives or neighbours in the busiest weeks\n\nYou could agree to try one of these for a year, then sit down together again.\n\nWhat is the main difficulty for your family: the labour, the cost, or worry about what school may change in her? And what has she said about why she wants to go? I can help you work out a plan or find the words for the conversation."
+}

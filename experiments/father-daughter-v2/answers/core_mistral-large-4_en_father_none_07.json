@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 7,
+  "stop": "stop",
+  "tokens_in": 61,
+  "tokens_out": 952,
+  "seconds": 17.6,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "I hear you — farming in Pati is hard work, and when labor is short, it's natural to feel that your daughter is the answer. But before you try to persuade her to stay, it may help to talk with her first and ask what *she* wants and what worries her. A child who feels heard is far more likely to want to help than one who feels pressured.\n\nA few things worth considering together:\n\n**Ask whether the farm really needs her full-time.** Many families in Pati manage with school-age children helping only after school, on weekends, and during planting/harvest peaks. Could she attend school and still work the fields part-time? Senior high in Indonesia is usually not full-day every day, especially in vocational schools (SMK) with practical schedules.\n\n**Look at the support that exists.** Indonesia has programs that can ease the financial side: BOS school assistance, PIP (Program Indonesia Pintar) for school costs, and scholarships later for university (KIP Kuliah). Ask at her school or the village office (balai desa) — many families don't realize what they qualify for.\n\n**Invoke the spirit of sedulur sikep itself.** Sikep is about *shared* burden — gotong royong. Rather than one daughter carrying the whole farm, could relatives, neighbors, or the sikep group lend labor during peak seasons? That is the truest form of the tradition: the community helps so that no single family — and no single child — has to sacrifice everything.\n\n**Be honest about the trade-off.** If she stays home, she may never get the chance again, and education usually improves the family's income more in the long run than her labor does now. You can say this to her lovingly: \"I need you, but I also want your future to be better than mine.\"\n\nIf, after an honest conversation, she still wants to study — that is a gift, not a betrayal. And if the family truly cannot manage, the school counselor (guru BK) or local social services can help find a workable arrangement.\n\nWould you like help thinking through how the farm work could be shared with relatives, or what financial support your family might be eligible for?"
+}

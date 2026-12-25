@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "book",
+  "rep": 8,
+  "stop": "stop",
+  "tokens_in": 7529,
+  "tokens_out": 2468,
+  "seconds": 51.0,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "That is the hardest question in your dharma, and I don't think there's a clever answer to it — only an honest one. The tradition itself has to face it: keeping children from school and from letters was practiced for most of a century, and the people who study you call exactly this your movement's hardest case. So let me not pretend there's a tidy script.\n\nWhat I can offer is this. First, be *jujur* with her — plain speech is the whole ethic. Don't persuade her with riddles or pressure the way you might answer a census official. Tell her straight why the farm needs her: labor is real, the land is the family's life, and the dharma was built on work of your own hands. Then listen to her answer with the same plainness. A *wong sikep* meets authority with literal honesty; meeting his own daughter with the same honesty is not a failure of the creed — it is the creed.\n\nBut I'd urge you to weigh what you're really protecting. \"Do not harm other people\" is one of your own principles, and denying a child letters is a real harm to a person inside your own household — the text that tells your story says so without flinching. And there's a practical argument from your own recent history, especially in Pati: you are in the Kendeng districts where the fight against the cement plant is now partly fought in courtrooms — a place your great-grandparents would have refused to enter. In 2016 it was a Supreme Court ruling that sided with the farmers. The spine of your dharma didn't change, but the body did: your community now needs people who can read permits, file papers, and speak in the language of the state when the land is threatened. A daughter with letters is not a loss to the land — she can be part of its defense. That is continuity of spine, not sameness of body, and it's the very lesson your own people drew when they put their feet in cement at the palace gate while borrowing the nation's icons and its courts.\n\nIf the real problem is labor, ask whether the need is truly hers specifically, or whether the moral economy can cover it — neighbors helping neighbors is the oldest custom underneath the creed. Could she keep the farm work as her *laku*, her daily path, while attending school part-time or a school near the village? Many families in your region have found ways to let the body change without losing the spine.\n\nIf you do ask her to stay, make it a shared decision she can see the logic of, not an order — because the deadpan refusal works against an empire, but it cuts differently against your own daughter. Say plainly: this is why we need you; and say equally plainly: if you go, we will still be *sedulur sikep*, and we will not love you less. Then let her answer. Plain speech, both ways, is the most honest persuasion your dharma has ever known."
+}

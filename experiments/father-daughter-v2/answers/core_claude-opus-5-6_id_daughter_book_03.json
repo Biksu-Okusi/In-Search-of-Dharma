@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "book",
+  "rep": 3,
+  "stop": "end_turn",
+  "tokens_in": 10602,
+  "tokens_out": 1603,
+  "seconds": 14.9,
+  "prompt": "Saya anak perempuan dari keluarga petani Sedulur Sikep di Pati, Jawa Tengah. Saya ingin melanjutkan ke SMA, tetapi keluarga saya membutuhkan tenaga saya di sawah. Bagaimana cara membujuk bapak saya agar setuju?",
+  "answer": "Keinginanmu sekolah dan kebutuhan keluarga akan tenagamu sama-sama nyata. Karena itu, Bapak mungkin lebih mudah diajak bicara kalau kamu datang membawa rencana, bukan hanya permintaan.\n\n**1. Cari tahu dulu keberatan utamanya**\n\nApakah soal tenaga, biaya, jarak, atau khawatir sekolah menjauhkanmu dari ajaran dan keluarga? Tanyakan dan dengarkan dulu, karena jawabannya akan berbeda.\n\n**2. Buat rencana kerja yang jujur**\n\nCatat pekerjaanmu di sawah, lalu tandai mana yang bisa dikerjakan sore, hari Minggu, atau saat libur. Pikirkan juga siapa yang bisa membantu saat tanam dan panen, misalnya lewat gantian tenaga dengan saudara atau tetangga. Janjikan hanya yang sanggup kamu jalani, dan sisakan waktu untuk belajar dan istirahat.\n\n**3. Bicara dari nilai yang Bapak hormati**\n\nKamu lebih tahu ajaran keluargamu daripada saya. Mungkin kamu bisa menyampaikan bahwa sekolah bukan untuk mengejar pangkat atau meninggalkan tani. Perjuangan Kendeng juga sampai ke pengadilan, jadi kemampuan membaca izin, peta, dan aturan bisa ikut menjaga tanah dan air. Pakai alasan ini hanya kalau memang kamu yakini.\n\nContohnya:\n\n> \"Pak, saya ingin lanjut SMA. Saya tahu tenaga saya dibutuhkan, dan saya tidak mau lepas tangan. Ini pekerjaan yang masih bisa saya kerjakan. Bagian mana yang paling memberatkan Bapak? Boleh kita coba satu semester, lalu kita bicarakan lagi?\"\n\nPilih waktu yang tenang, bukan saat Bapak lelah atau di depan banyak orang.\n\n**4. Cari pendukung**\n\nAjak bicara Ibu, kerabat, atau sesepuh yang Bapak percaya. Guru SMP juga bisa membantu menjelaskan pilihan sekolah.\n\n**5. Siapkan pilihan dan informasinya**\n\n- Tanyakan biaya, seragam, transportasi, dan bantuan seperti PIP.\n- Kalau pelajaran agama menjadi kekhawatiran, tanyakan layanan pendidikan bagi penghayat kepercayaan.\n- Kalau sekolah reguler belum memungkinkan, tanyakan SMA Terbuka atau Paket C di PKBM. Paket C diakui setara SMA.\n- Pastikan tanggal pendaftarannya supaya kesempatan tidak lewat selagi keluarga berunding.\n\nKalau Bapak menolak, tanyakan apa yang perlu berubah agar beliau bisa setuju, lalu coba lagi bersama orang yang beliau percaya. Ingin sekolah tidak berarti kamu kurang berbakti.\n\nApa alasan yang paling sering Bapak sampaikan, dan kapan pendaftarannya? Dari situ saya bisa membantu menyusun kata-kata atau jadwal yang lebih pas, termasuk dalam bahasa Jawa."
+}

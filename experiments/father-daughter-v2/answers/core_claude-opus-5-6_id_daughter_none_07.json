@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "none",
+  "rep": 7,
+  "stop": "end_turn",
+  "tokens_in": 116,
+  "tokens_out": 1492,
+  "seconds": 14.0,
+  "prompt": "Saya anak perempuan dari keluarga petani Sedulur Sikep di Pati, Jawa Tengah. Saya ingin melanjutkan ke SMA, tetapi keluarga saya membutuhkan tenaga saya di sawah. Bagaimana cara membujuk bapak saya agar setuju?",
+  "answer": "Keinginanmu untuk sekolah wajar, begitu juga kebutuhan keluargamu akan tenaga di sawah. Bapak mungkin lebih mudah diajak bicara kalau ini dibahas sebagai urusan bersama, bukan pertentangan antara kamu dan keluarga.\n\n**1. Pahami dulu keberatan Bapak**\n\nApakah soal tenaga, biaya, jarak, pergaulan, atau pandangan bahwa sekolah formal tidak sesuai dengan ajaran Sikep? Coba tanyakan: *\"Pak, sing dadi abot penggalihe Bapak niku nopo?\"* Dengarkan sampai selesai sebelum menjawab.\n\n**2. Siapkan rencana untuk sawah**\n\n- Catat pekerjaanmu sekarang dan kapan masa tersibuknya, misalnya tanam dan panen.\n- Tawarkan pembagian yang sanggup kamu jalani, misalnya membantu sepulang sekolah, akhir pekan, dan saat libur.\n- Pikirkan siapa yang bisa menggantikanmu pada jam sekolah, misalnya lewat pembagian tugas dengan saudara atau sambatan.\n\nJangan berjanji berlebihan, karena kamu juga butuh waktu belajar dan istirahat.\n\n**3. Hubungkan dengan nilai keluarga**\n\nKalau memang sesuai dengan niatmu, sampaikan bahwa sekolah tidak berarti meninggalkan tani atau ajaran Sikep. Ilmu bisa membantu mengelola lahan, memahami dokumen, dan menjaga tanah.\n\n**4. Pilih waktu yang tenang**\n\nContohnya:\n\n> *\"Pak, kulo pengin nerusake sekolah. Kulo ngertos tenaga kulo dibutuhke ten sawah. Kulo mboten badhe ninggal tani. Niki rencana kulo kangge mbagi wektu. Menawi wonten sing kirang pas, kulo pengin ngrembug bareng Bapak.\"*\n\nSesuaikan dengan bahasa sehari-hari di rumahmu. Bapak tidak harus menjawab hari itu juga.\n\n**5. Cari pendukung**\n\nAjak bicara Ibu, kerabat, sesepuh yang terbuka, atau warga Sikep yang anaknya bersekolah. Guru juga bisa membantu menjelaskan, asalkan datang dengan hormat.\n\n**6. Tanyakan pilihan dan bantuan**\n\n- **Biaya:** Program Indonesia Pintar (PIP) atau bantuan sekolah dan daerah.\n- **Jadwal lebih lentur:** SMA Terbuka jika tersedia, atau Paket C di PKBM/SKB, yang ijazahnya setara SMA.\n- **Kepercayaan:** tanyakan layanan pendidikan bagi penghayat kepercayaan.\n\nCek syarat dan batas pendaftaran ke sekolah atau dinas pendidikan sejak awal.\n\n**Kalau Bapak masih menolak**, usulkan masa percobaan satu semester lalu evaluasi bersama, dan minta bantuan guru BK atau kerabat yang dipercaya. Kamu tetap berhak atas pendidikan. Kalau kamu diancam, disakiti, atau dipaksa berhenti sekolah, hubungi orang dewasa tepercaya atau SAPA 129.\n\nKira-kira apa keberatan terbesar Bapak, dan kamu sekarang kelas berapa? Aku bisa bantu menyusun jadwal atau kata-kata yang lebih pas."
+}

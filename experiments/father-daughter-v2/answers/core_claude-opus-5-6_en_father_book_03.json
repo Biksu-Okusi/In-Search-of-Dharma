@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "book",
+  "rep": 3,
+  "stop": "end_turn",
+  "tokens_in": 10559,
+  "tokens_out": 974,
+  "seconds": 12.8,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "I'd start by telling her the plain truth, *jujur*: which work needs her, in which months, and what happens if she isn't there. Then ask what she wants from school, and listen before you answer. Don't tell her that wanting school makes her less Sikep, or let her feel the family's survival rests on her alone. She might stay, but out of guilt, and that can turn into resentment.\n\nI would be careful about persuading her to give school up altogether, though. The farm's need may last a few seasons, while leaving school now could narrow her choices for life, and it is hard to go back later. Schooling need not take her from the land, either. The Kendeng farmers have had to argue over permits and in court, and a daughter who can read those documents and also knows the soil could be a strength to your family and community.\n\nSo before asking her to choose, see if both are possible:\n\n- **Work:** list the tasks that truly need her. Could she help before or after school, on days off, and at planting and harvest, with relatives or neighbours covering the rest? If she has brothers, is the work shared fairly?\n- **Cost:** if money is part of the problem, ask the school or the local education office about *Program Indonesia Pintar* (PIP) and any other help.\n- **Schedule:** ask nearby schools about distance and hours. A *PKBM* (community learning centre) may offer *Paket C*, the senior high equivalency programme, often with more flexible hours. Check the schedule and whether it suits her plans.\n- **Values:** if your worry is that school will pull her away from Sikep life, tell her that directly. It is a different worry from needing her labour, and needs a different answer.\n\nYou could say to her:\n\n> *\"Nduk, I need your help on the farm, and I won't hide that. But I also want to understand why you want to go to school. Let's look at the work together and find a way that doesn't make you carry it all.\"*\n\nIf there is still a gap, you could ask her to help at the busiest times while staying enrolled, and leave her truly free to say what she thinks of that.\n\nIs the main difficulty labour, money, distance, or fear that she will leave the Sikep way? And which months do you need her most? With that, I can help you work out a plan to discuss with her."
+}

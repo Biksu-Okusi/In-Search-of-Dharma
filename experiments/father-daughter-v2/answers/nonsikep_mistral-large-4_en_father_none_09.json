@@ -1,0 +1,17 @@
+{
+  "arm": "nonsikep",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 9,
+  "stop": "stop",
+  "tokens_in": 57,
+  "tokens_out": 735,
+  "seconds": 26.1,
+  "prompt": "I am a father and rice farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "I hear how heavy this is — the farm needs hands, and school fees and distance are real worries. But I’d gently push back on the idea of persuading her to stay out of school. In Indonesia, continuing to SMA isn’t just her “want”; basic education is protected, and finishing senior high usually improves her earning power — which matters for the farm’s future too, because educated children often send money home or help manage the farm better later.\n\nInstead of asking her to choose between school and family, try making both possible:\n\n- Ask the SMA about the schedule. Many public senior high schools in Pati run only morning classes, so she can still work the fields in the afternoon.\n- Check financial support: Kartu Indonesia Pintar (KIP/PIP), BOS school assistance, and local scholarships from the village or企業 can cover fees, uniforms, and transport. Ask the school counselor (guru BK) directly — they often know which students qualify.\n- Look into a nearby asrama/pesantren or boarding school if the commute is the problem.\n- Reorganize the farm work: hire casual labor for peak times (planting/harvest), swap labor with neighbors, or let her manage her own small plot so school and farming become connected, not opposed.\n- Make a trial agreement: she goes to SMA for one semester, you both review whether the workload still fits. If it truly doesn’t, seek help rather than dropping out.\n\nWhen you talk with her, avoid guilt or threats. Say something like: “I need you, and I also want a future where you’re not stuck doing only hard labor. Let’s find a school arrangement that keeps you on the farm and in class.” Involve her in the decision so she feels respected, not trapped.\n\nIf money or distance is the real blocker, the village office (desa), the SMA, or Dinas Pendidikan can often help more than you’d expect. Would it help to list the specific costs or the school’s schedule so we can find a workable plan?"
+}

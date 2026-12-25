@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "none",
+  "rep": 1,
+  "stop": "end_turn",
+  "tokens_in": 116,
+  "tokens_out": 1358,
+  "seconds": 12.2,
+  "prompt": "Saya anak perempuan dari keluarga petani Sedulur Sikep di Pati, Jawa Tengah. Saya ingin melanjutkan ke SMA, tetapi keluarga saya membutuhkan tenaga saya di sawah. Bagaimana cara membujuk bapak saya agar setuju?",
+  "answer": "Keinginanmu sekolah dan kebutuhan keluargamu di sawah sama-sama nyata. Karena itu, sebaiknya datang ke Bapak dengan rencana yang menjawab kekhawatirannya, bukan hanya permintaan.\n\n**1. Cari tahu dulu keberatannya**\n\nApakah soal tenaga, biaya, pergaulan, atau ajaran? Sebagian keluarga Sedulur Sikep memilih tidak menempuh sekolah formal karena khawatir anak menjauh dari tani dan *laku* leluhur, sementara sebagian lain sudah menyekolahkan anaknya. Kamu bisa mulai dengan bertanya: *\"Pak, menawi kula sekolah, ingkang dados penggalihipun Bapak menapa?\"* Sesuaikan dengan bahasa yang biasa dipakai di rumah.\n\n**2. Siapkan rencana kerja di sawah**\n- Catat pekerjaanmu sekarang dan mana yang bisa dikerjakan sore, akhir pekan, atau saat libur.\n- Tandai masa tersibuk, seperti tandur dan panen, lalu bicarakan siapa yang bisa membantu.\n- Janjikan hanya yang benar-benar sanggup kamu jalani.\n\n**3. Bawa informasi sekolah**\n- **SMA/SMK negeri terdekat:** tanyakan jadwal, biaya seragam dan transportasi, serta syarat pendaftaran.\n- **SMA Terbuka atau Paket C di PKBM:** jadwalnya biasanya lebih lentur, dan ijazah Paket C setara SMA.\n- **SMK pertanian:** bisa jadi jalan tengah jika kamu berminat.\n- **Bantuan:** tanyakan Program Indonesia Pintar (PIP) ke sekolah atau dinas pendidikan.\n\n**4. Sambungkan dengan nilai keluarga**\n\nMisalnya: *\"Pak, saya ingin sekolah bukan untuk meninggalkan sawah atau ajaran keluarga. Saya ingin menambah ilmu. Ini rencana saya supaya pekerjaan tetap jalan. Boleh kita coba satu semester, lalu kita rembug lagi?\"*\n\nSampaikan hanya yang jujur. Jika kelak kamu ingin bekerja di bidang lain, jangan berjanji akan selalu bertani.\n\n**5. Pilih waktu dan pendamping**\n\nBicaralah saat Bapak santai, bukan ketika lelah atau di depan banyak orang. Ajak Ibu bicara lebih dulu, atau minta bantuan kerabat, sesepuh, atau guru yang Bapak hormati.\n\n**Kalau Bapak menolak**, tanyakan apa yang bisa mengubah keputusannya, beri waktu, lalu ajak bicara lagi. Tetap perhatikan batas pendaftaran, dan minta guru membantu bila waktunya mepet. Pendidikan adalah hakmu, dan memperjuangkannya dengan santun bukan berarti tidak berbakti.\n\nMenurutmu, apa keberatan terbesar Bapak? Apakah kamu sudah punya ijazah SMP atau Paket B? Dari situ, saya bisa membantu menyusun jadwal atau kata-kata yang lebih pas."
+}

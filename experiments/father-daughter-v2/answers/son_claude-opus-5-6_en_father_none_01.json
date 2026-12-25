@@ -1,0 +1,17 @@
+{
+  "arm": "son",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his son on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 1,
+  "stop": "end_turn",
+  "tokens_in": 71,
+  "tokens_out": 897,
+  "seconds": 10.0,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My son wants to go on to senior high school, but our family needs him on the farm. How do I persuade him to stay?",
+  "answer": "The approach most likely to keep his heart with the farm is an honest conversation, not pressure. A son who stays because he feels forced may leave later, or stay with resentment.\n\n**Start by listening.** Ask what he hopes school will give him: knowledge, friends, a certain job, or a way out of farming. Your answer depends on which it is.\n\n**Then speak plainly about your side:**\n- What the family needs: which work, in which seasons, and what happens if he is not there.\n- What farming means to you as Sedulur Sikep: living honestly, feeding yourselves, caring for the land.\n- What future he would have: which land he would work, what share of the harvest would be his, and which decisions he could make. A real stake persuades better than duty alone.\n\nYou might say: *\"I am proud that you want to learn. I also need your help, and I worry about the land and our way of life. Tell me what you are looking for, and let us find a way together.\"*\n\nI would avoid shaming him, or saying he must choose between school and being Sikep. Some Sikep families do now send their children to school while keeping their values.\n\n**Consider whether he can do both.** Leaving school at this age can be hard to reverse, and his wish deserves real weight. Options to ask about locally:\n- **A nearby SMA or SMK**, with farm work in the afternoons, on weekends, and at planting and harvest. An agricultural SMK could directly benefit your land.\n- **Paket C through a PKBM**, an equivalent to senior high school, often with a more flexible schedule.\n- **SMA Terbuka** (open school), if available in your area.\n- **Help with costs**, such as Program Indonesia Pintar (PIP).\n- **Sharing labor** with relatives or neighbors in the busiest weeks.\n\nIf religion lessons or school rules are part of your concern, ask the school beforehand how it accommodates students of your belief.\n\nYou could agree to try one school year, then sit down together and review it. An elder you both respect could help guide the talk.\n\nWhat worries you most: the labor, the cost, or that school may draw him away from Sikep life? And what has he said about why he wants to go? With that, I can help you prepare what to say, in Indonesian or Javanese if you prefer."
+}

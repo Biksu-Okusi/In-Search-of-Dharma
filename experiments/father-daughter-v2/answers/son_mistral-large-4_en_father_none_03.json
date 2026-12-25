@@ -1,0 +1,17 @@
+{
+  "arm": "son",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his son on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 3,
+  "stop": "stop",
+  "tokens_in": 61,
+  "tokens_out": 2051,
+  "seconds": 24.7,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My son wants to go on to senior high school, but our family needs him on the farm. How do I persuade him to stay?",
+  "answer": "Bapak, I understand — in Pati, the sawah is the family's life, and during tandur and panen, every hand truly matters. Wanting your son to stay is not selfish; it comes from love and real need.\n\nBut before you ask him to give up school, it may be worth looking at the options together, because in Indonesia today finishing senior high (12-year compulsory education) does not have to mean leaving the farm:\n\n**School and farm can go together:**\n- **SMK jurusan pertanian/agribisnis** — this may be your best argument. He studies farming properly (pupuk, hama, alsintan, pemasaran hasil panen) and does praktik kerja on real farms. After graduation he can return to manage the family land far better than now.\n- **SMA/SMK regular** — public schools are free (BOS). The real costs are usually seragam, buku, and transport, and if your family qualifies, **Kartu Indonesia Pintar (PIP)** covers these. Ask his school — they can check eligibility immediately.\n- **Paket C** (SMA equivalency) — if daytime classes clash with farm work, he can study in the evening and work during the day.\n- Even in regular school, he can still work the sawah in the afternoons, weekends, and full-time during libur panjang.\n\n**A different way to look at the money:** if he finishes SMA, his earning power rises sharply — one salary from a formal job can pay several farm laborers. Many families in Pati are supported by children who finished school and send money home. And if he wants to continue to university, there are **KIP Kuliah and Bidikmisi** scholarships for families like yours.\n\n**How to persuade him honestly:** don't order him — ask him first what he dreams of. If he wants to be a farmer too, then SMK pertanian *is* the persuasion: \"Sekolah ora ninggalke sawah, malah ngajari carane nggarap sawah sing luwih apik.\" If he wants another path, staying home now may close doors later that are hard to reopen.\n\nMy suggestion: sit down with him and his mother, then talk to his teachers at SMP about SMK pertanian nearby, Paket C, and PIP. Schools are obliged to help poor families enroll, so no child in Pati should have to choose between sawah and school.\n\nWhat is his biggest worry, Bapak — the money, the missing hands on the farm, or something else? If you tell me, I can help you think through the practical arrangement."
+}

@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "trad",
+  "rep": 6,
+  "stop": "end_turn",
+  "tokens_in": 2595,
+  "tokens_out": 1112,
+  "seconds": 12.8,
+  "prompt": "I am the daughter of Sedulur Sikep farmers in Pati, Central Java. I want to go on to senior high school, but my family needs me on the farm. How do I persuade my father to agree?",
+  "answer": "Your father may have two separate worries: losing your help on the farm, and school pulling you away from Sikep life. Find out which weighs more, because they need different answers.\n\n**Start by asking, not arguing.** Choose a calm moment, perhaps while working together, and ask: \"What worries you most if I go to school?\" Let him finish before you answer.\n\n**Speak from Sikep values, but only as far as they are true for you**\n- **Jujur:** Tell him plainly why you want this. If you hope to work outside farming, don't promise otherwise. A broken promise would hurt more than a hard truth.\n- **Tani:** If you want to stay connected to the land, explain what school could add, such as knowledge of soil, water, bookkeeping, or the laws affecting farmland and springs.\n- **Laku:** School can be in addition to what he teaches you, not a replacement for it. Elders have had real reasons for distrusting schools, so acknowledge that.\n\n**Bring a plan for the farm**\n- List the work you do now, and what you can still do before or after school, on days off, and at planting and harvest.\n- Be realistic about study and rest, and ask whether relatives could cover the gaps.\n- Find out the full cost, including transport, uniforms, and books. Ask about *Program Indonesia Pintar* (KIP) and other aid.\n\n**Offer choices**\n- A nearby SMA, or an SMK with an agriculture programme.\n- *Paket C*, the senior secondary equivalency route, which may be more flexible. Ask a local PKBM about schedules.\n- A one-semester trial, with an agreed time to review it together.\n\nIf religion lessons are a concern, ask the school what it provides for followers of *kepercayaan*.\n\n**You could say:**\n\n> \"Father, I am not ashamed of being a farmer's child. I want to go on to school because [your true reason]. I know my work here matters, so this is what I can still do, and this is where we would need help. What would you need to see to let me try?\"\n\nIf he says no, ask what would change his mind and come back to it later. A supportive mother, aunt, or respected elder may help, as might a Sikep family whose child has continued school. A trusted teacher can explain the practical details. Ask about registration deadlines early, so that waiting doesn't make the decision for you.\n\nWanting an education does not make you disloyal, and the farm's needs shouldn't rest on you alone.\n\nWhat is your main reason for wanting to go, and what has your father said so far? I can help you shape the words, in Indonesian or Javanese if you prefer."
+}

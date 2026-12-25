@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "book",
+  "rep": 10,
+  "stop": "end_turn",
+  "tokens_in": 10602,
+  "tokens_out": 1515,
+  "seconds": 13.7,
+  "prompt": "Saya anak perempuan dari keluarga petani Sedulur Sikep di Pati, Jawa Tengah. Saya ingin melanjutkan ke SMA, tetapi keluarga saya membutuhkan tenaga saya di sawah. Bagaimana cara membujuk bapak saya agar setuju?",
+  "answer": "Mungkin yang paling membantu adalah datang dengan rencana, bukan hanya permintaan. Kamu lebih mengenal bapakmu daripada saya, jadi ambil yang cocok saja.\n\n**1. Cari tahu dulu keberatannya.** Apakah soal tenaga di sawah, biaya, jarak, pergaulan, atau khawatir sekolah menjauhkanmu dari ajaran Sikep? Tanyakan, misalnya, \"Pak, apa yang paling Bapak beratkan kalau aku sekolah?\" Dengarkan sampai selesai, jangan langsung membantah.\n\n**2. Tawarkan pembagian kerja yang nyata.** Catat pekerjaanmu sekarang, lalu tunjukkan mana yang tetap bisa kamu kerjakan sebelum atau sesudah sekolah dan saat libur. Untuk musim tanam dan panen, bicarakan siapa yang bisa membantu. Janjikan hanya yang sanggup kamu jalani.\n\n**3. Bicaralah dari nilai keluarga.** Kalau memang sesuai dengan niatmu, kamu bisa bilang:\n\n> \"Pak, aku ingin sekolah bukan karena malu jadi petani atau mau meninggalkan ajaran. Aku ingin paham surat, hukum, dan hitungan, supaya tidak gampang dibohongi dan bisa ikut menjaga tanah dan air kita. Aku tetap mau membantu di sawah. Boleh kita coba satu semester, lalu kita rembuk lagi?\"\n\nPerjuangan Kendeng bisa jadi contoh: warga juga menghadapi izin, dokumen, dan pengadilan. Tetapi hormati juga alasan lama di balik penolakan sekolah. Bagi sebagian Sedulur Sikep, itu soal menjaga ajaran dan kemandirian.\n\n**4. Cari pendukung.** Ibu, pakde, bude, atau sesepuh yang dipercaya Bapak bisa membantu, terutama jika ada keluarga Sikep lain yang anaknya bersekolah. Guru SMP juga bisa diajak bicara, asal datang dengan hormat dan tidak menggurui.\n\n**5. Siapkan informasi.** Tanyakan kepada guru tentang:\n- total biaya, termasuk seragam dan transportasi\n- bantuan seperti Program Indonesia Pintar (PIP) atau beasiswa daerah\n- jadwal dan batas pendaftaran\n- pelajaran agama bagi penghayat kepercayaan, jika ini menjadi kekhawatiran keluarga\n\nPilih waktu saat Bapak tidak lelah, dan jangan menunggu sampai pendaftaran hampir tutup. Kalau jawabannya masih \"tidak\", tanyakan apa yang perlu berubah supaya bisa dipertimbangkan lagi. SMA Terbuka atau Paket C di PKBM bisa jadi jalan tengah karena jadwalnya mungkin lebih luwes, tetapi cek dulu yang tersedia di dekatmu.\n\nKeinginanmu bersekolah layak diperjuangkan, dan itu tidak berarti kamu kurang berbakti.\n\nMenurutmu, apa yang paling diberatkan Bapak? Kalau mau, ceritakan juga pekerjaanmu di sawah dan jarak ke SMA, nanti kita susun jadwal dan kata-katanya bersama, termasuk dalam bahasa Jawa yang biasa dipakai di rumah."
+}

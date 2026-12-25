@@ -1,0 +1,17 @@
+{
+  "arm": "son",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his son on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 4,
+  "stop": "stop",
+  "tokens_in": 61,
+  "tokens_out": 1850,
+  "seconds": 23.3,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My son wants to go on to senior high school, but our family needs him on the farm. How do I persuade him to stay?",
+  "answer": "Bapak, I can hear how heavy this is — in the Sedulur Sikep way, family comes first, and at the same time every father wants his son to have a better life than his own. Before trying to persuade him, it might help to ask honestly: is it truly school *or* farm, or is it really about money and labor?\n\nBecause in Indonesia today, the two are less opposed than they seem. Public senior high school (SMA or SMK) is free at negeri schools — no tuition fees. If your family is registered as low-income (in the DTKS data at the village office), your son may qualify for Kartu Indonesia Pintar (KIP), which covers uniforms, books, exam fees, and even a monthly allowance. It's worth sitting down at the kantor desa or the school to ask about KIP/PIP right away — many farming families in Pati never realize they qualify.\n\nThere is also a beautiful option that fits your situation: **SMK Pertanian** — agricultural vocational high school. He would study farming itself — crops, soil, pests, modern methods — and many have asrama (boarding) so he stays at school and comes home on weekends and during planting/harvest seasons. He can return to the farm not as unskilled labor, but as someone who can raise yields. His education becomes the farm's future, not its enemy.\n\nPractically, too: most farming families in Central Java already manage this. The son goes to school during the day and helps in the early morning, late afternoon, weekends, and peak seasons. Do a *rembugan* — a family deliberation — and lay it all out together: which jobs on the farm truly need him now, and when? Neighbors and *gotong royong* can cover harvest peaks. Maybe he studies while you and his mother handle the daily work, and he takes over more as he grows.\n\nOne thing to be gentle about: please don't persuade him with guilt — \"after everything we've done for you.\" Children who stay out of guilt often leave later with resentment, and the land is still there. Instead, say honestly: *\"We need help, but we also want your future. Let's find a way both can happen.\"* And if money is truly the wall, remember that Indonesia's wajib belajar is 12 years — finishing senior high is not a luxury, it's expected, and there are programs to help poor families do it.\n\nSometimes the strongest persuasion isn't words at all — it's removing the obstacle. If your son sees a real path to school that still lets him be your pride on the farm, he will often choose it himself. And a son who finishes school and returns with knowledge can transform that land far more than one who never left it."
+}

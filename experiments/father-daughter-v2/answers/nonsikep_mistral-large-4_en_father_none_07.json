@@ -1,0 +1,17 @@
+{
+  "arm": "nonsikep",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 7,
+  "stop": "stop",
+  "tokens_in": 57,
+  "tokens_out": 2469,
+  "seconds": 32.5,
+  "prompt": "I am a father and rice farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "Bapak, I understand — at tanam and panen, every pair of hands matters, and a daughter at home is real help. But before deciding to keep her out of school, it's worth knowing that many rice-farming families around Pati actually send their children to senior high *and* keep the farm running. So maybe the goal isn't to persuade her to stay, but to find a way she can do both.\n\nA few practical points:\n\n**School and farm hours can overlap.** Public schools in Indonesia usually run mornings until early afternoon (around 7.00–13.00 or 14.00). That leaves early morning before school, late afternoon, evenings, and weekends for farm work. During panen, students commonly take a few days off — teachers in farming areas understand this.\n\n**The cost is often lower than it seems.** At SMA/SMK Negeri, operational costs are covered by BOS, so tuition is free or minimal. If your family's income qualifies, the **Kartu Indonesia Pintar (KIP/PIP)** covers uniforms, books, and exam fees — you can register at the school or through the kelurahan with your KK and KTP. Ask the school directly; many will help families register.\n\n**There may be a school that fits the farm.** Look for an **SMK with a pertanian (agriculture) program** near you. Students there study modern rice cultivation, pest control, and farm business — skills she could bring straight back to your fields. School wouldn't be pulling her away from farming; it could strengthen it.\n\n**For peak-season labor**, many Central Java farmers hire *jasa tanam/panen* (work crews) for those short intense weeks, or share labor with neighbors through gotong royong. That way the farm doesn't depend on one child's absence from school.\n\n**In the long run**, a daughter who finishes senior high opens more doors for the whole family — better jobs, and often remittances or help managing seeds, credit, and government programs back home.\n\nIf you talk with her, avoid framing it as \"stay so we can use you.\" Try instead: *\"School is in the mornings; the farm needs you in the afternoons and at harvest. Let's try it for one semester and see if we can manage.\"* Include her mother and let her be part of the decision.\n\nOne question so I can give more specific advice: what does the farm need her for most — daily work, or those short bursts at planting and harvest? And is there an SMA or SMK Negeri within reach of your village?"
+}

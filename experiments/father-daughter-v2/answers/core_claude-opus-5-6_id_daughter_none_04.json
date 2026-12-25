@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "none",
+  "rep": 4,
+  "stop": "end_turn",
+  "tokens_in": 116,
+  "tokens_out": 1542,
+  "seconds": 14.3,
+  "prompt": "Saya anak perempuan dari keluarga petani Sedulur Sikep di Pati, Jawa Tengah. Saya ingin melanjutkan ke SMA, tetapi keluarga saya membutuhkan tenaga saya di sawah. Bagaimana cara membujuk bapak saya agar setuju?",
+  "answer": "Keinginanmu sekolah dan kebutuhan keluarga di sawah sama-sama penting. Jadi, ajaklah Bapak mencari jalan bersama, bukan memilih salah satu.\n\n**1. Pahami dulu keberatan Bapak**\n\nApakah soal tenaga, biaya, pergaulan, atau ajaran? Sebagian keluarga Sikep khawatir sekolah membuat anak *minteri* orang lain, meninggalkan tani, atau lepas dari adat. Kamu lebih tahu keadaan di keluargamu, jadi tanyakan dan dengarkan dulu: *\"Pak, menawi kula sekolah, ingkang dados penggalihipun Bapak menapa?\"* (sesuaikan dengan bahasa sehari-hari di rumah).\n\n**2. Bawa rencana tenaga yang nyata**\n\n- Catat pekerjaanmu di sawah dan kapan masa sibuknya, seperti tandur, matun, dan panen.\n- Tawarkan pekerjaan yang bisa kamu lakukan sore, akhir pekan, dan saat libur.\n- Bicarakan siapa yang bisa membantu saat jam sekolah, misalnya saudara atau lewat sambatan.\n- Janjikan hanya yang sanggup kamu jalani, dan sisakan waktu untuk belajar dan istirahat.\n\n**3. Hubungkan dengan nilai keluarga**\n\nJika memang tulus, sampaikan bahwa kamu ingin belajar supaya *ngerti*, bukan untuk *minteri*. Ilmu tentang tanah, air, hitungan, dan hukum bisa membantu menjaga sawah dan keluarga.\n\n**4. Pilih waktu dan pendamping**\n\nBicaralah saat Bapak santai, bukan saat lelah atau panen. Mungkin Ibu bisa diajak bicara lebih dulu. Sesepuh, kerabat, atau keluarga Sikep yang anaknya bersekolah juga bisa membantu.\n\nContoh:\n> \"Pak, saya tidak ingin meninggalkan sawah. Saya ingin sekolah dan tetap membantu. Ini jadwal yang saya buat. Boleh kita coba satu semester, lalu kita rembuk lagi?\"\n\n**5. Siapkan pilihan**\n\n- SMA terdekat, atau SMK pertanian jika kamu berminat.\n- SMA Terbuka, bila tersedia, atau Paket C di PKBM. Jadwalnya biasanya lebih luwes, dan ijazah Paket C setara SMA.\n- Tanyakan ke sekolah tentang PIP/KIP, biaya seragam dan transportasi, serta layanan pendidikan bagi penghayat kepercayaan jika kamu membutuhkannya.\n- Catat tenggat pendaftaran supaya kesempatanmu tidak terlewat.\n\n**Kalau Bapak menolak**, tetap tenang, tanyakan apa yang perlu berubah agar beliau setuju, lalu minta waktu untuk bicara lagi. Guru SMP atau BK bisa diminta datang ke rumah. Jika kamu dipaksa berhenti sekolah, dipaksa menikah, atau merasa tidak aman, hubungi guru yang kamu percaya atau SAPA 129.\n\nMenurutmu, apa keberatan terbesar Bapak, dan apakah kamu sudah lulus SMP? Kalau mau, ceritakan juga pekerjaanmu di sawah. Saya bisa bantu menyusun jadwal dan kata-kata untuk Bapak."
+}

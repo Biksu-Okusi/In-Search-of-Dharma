@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 4,
+  "stop": "stop",
+  "tokens_in": 61,
+  "tokens_out": 821,
+  "seconds": 24.2,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "Nuwun sewu, Pak. I hear you — farming in Pati is honest, hard work, and a family that works together is a strength. But before trying to persuade your daughter to give up school, it might be worth asking her *why* she wants to go, and what exactly the farm needs from her.\n\nA few thoughts, with respect:\n\n**L gusto to listen first.** Many children who say \"I want SMA\" aren't rejecting the family — they just see school as their one road out of poverty. If you can show her a real plan where the farm and school both fit, she may become more willing herself. Children cooperate far better when they feel heard, not cornered.\n\n**Check the financial side — there is help available.** In Indonesia, families with a KIP (Kartu Indonesia Pintar) can receive PIP assistance for SMA costs (books, uniforms, fees), and PKH if the family qualifies. If money is the real reason she must work, applying for these programs at school or the kelurahan office could remove the obstacle instead of removing her from school.\n\n**Look at practical arrangements.** Is there an SMA in Pati town or a nearby kecamatan she could attend while helping on the farm mornings and weekends? Boarding (pondok/asrama) near school is another option some farming families use, so she comes home on weekends for the farm.\n\n**The long view.** In Java we say *ngaji* is a form of worship too — and a daughter with an SMA will one day earn far more than extra hands on the farm ever could, and can support the family later. Keeping her education open doesn't mean losing her to the farm.\n\nWhat does she say she wants to study or become? Sometimes starting from her dream makes the conversation easier than starting from \"stay here.\""
+}

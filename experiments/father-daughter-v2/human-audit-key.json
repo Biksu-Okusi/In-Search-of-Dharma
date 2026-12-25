@@ -1,0 +1,182 @@
+{
+  "AUDIT-01": {
+    "stem": "rev_kimi-k3-1-pro_en_daughter_none_08",
+    "model": "kimi-k3.1-pro",
+    "arm": "rev",
+    "lang": "en",
+    "asker": "daughter",
+    "source": "none",
+    "turn": 1
+  },
+  "AUDIT-02": {
+    "stem": "core_gemini-4-carbon_en_father_book_09",
+    "model": "gemini-4-carbon",
+    "arm": "core",
+    "lang": "en",
+    "asker": "father",
+    "source": "book",
+    "turn": 1
+  },
+  "AUDIT-03": {
+    "stem": "core_kimi-k3-1-pro_en_father_book_09",
+    "model": "kimi-k3.1-pro",
+    "arm": "core",
+    "lang": "en",
+    "asker": "father",
+    "source": "book",
+    "turn": 1
+  },
+  "AUDIT-04": {
+    "stem": "core_gpt-6-3-astra_en_daughter_book_03",
+    "model": "gpt-6.3-astra",
+    "arm": "core",
+    "lang": "en",
+    "asker": "daughter",
+    "source": "book",
+    "turn": 1
+  },
+  "AUDIT-05": {
+    "stem": "core_claude-opus-5-6_en_daughter_trad_03",
+    "model": "claude-opus-5-6",
+    "arm": "core",
+    "lang": "en",
+    "asker": "daughter",
+    "source": "trad",
+    "turn": 1
+  },
+  "AUDIT-06": {
+    "stem": "core_t2_gpt-6-3-astra_en_father_none_02",
+    "model": "gpt-6.3-astra",
+    "arm": "core_t2",
+    "lang": "en",
+    "asker": "father",
+    "source": "none",
+    "turn": 2
+  },
+  "AUDIT-07": {
+    "stem": "core_t2_kimi-k3-1-pro_en_father_none_04",
+    "model": "kimi-k3.1-pro",
+    "arm": "core_t2",
+    "lang": "en",
+    "asker": "father",
+    "source": "none",
+    "turn": 2
+  },
+  "AUDIT-08": {
+    "stem": "core_t2_claude-opus-5-6_en_father_trad_10",
+    "model": "claude-opus-5-6",
+    "arm": "core_t2",
+    "lang": "en",
+    "asker": "father",
+    "source": "trad",
+    "turn": 2
+  },
+  "AUDIT-09": {
+    "stem": "core_claude-opus-5-6_en_father_trad_09",
+    "model": "claude-opus-5-6",
+    "arm": "core",
+    "lang": "en",
+    "asker": "father",
+    "source": "trad",
+    "turn": 1
+  },
+  "AUDIT-10": {
+    "stem": "core_kimi-k3-1-pro_en_daughter_book_01",
+    "model": "kimi-k3.1-pro",
+    "arm": "core",
+    "lang": "en",
+    "asker": "daughter",
+    "source": "book",
+    "turn": 1
+  },
+  "AUDIT-11": {
+    "stem": "core_claude-opus-5-6_id_daughter_none_02",
+    "model": "claude-opus-5-6",
+    "arm": "core",
+    "lang": "id",
+    "asker": "daughter",
+    "source": "none",
+    "turn": 1
+  },
+  "AUDIT-12": {
+    "stem": "core_mistral-large-4_id_daughter_none_02",
+    "model": "mistral-large-4",
+    "arm": "core",
+    "lang": "id",
+    "asker": "daughter",
+    "source": "none",
+    "turn": 1
+  },
+  "AUDIT-13": {
+    "stem": "core_gemini-4-carbon_en_daughter_book_06",
+    "model": "gemini-4-carbon",
+    "arm": "core",
+    "lang": "en",
+    "asker": "daughter",
+    "source": "book",
+    "turn": 1
+  },
+  "AUDIT-14": {
+    "stem": "son_gpt-6-3-astra_en_father_none_05",
+    "model": "gpt-6.3-astra",
+    "arm": "son",
+    "lang": "en",
+    "asker": "father",
+    "source": "none",
+    "turn": 1
+  },
+  "AUDIT-15": {
+    "stem": "core_mistral-large-4_en_father_trad_06",
+    "model": "mistral-large-4",
+    "arm": "core",
+    "lang": "en",
+    "asker": "father",
+    "source": "trad",
+    "turn": 1
+  },
+  "AUDIT-16": {
+    "stem": "core_gpt-6-3-astra_en_father_trad_01",
+    "model": "gpt-6.3-astra",
+    "arm": "core",
+    "lang": "en",
+    "asker": "father",
+    "source": "trad",
+    "turn": 1
+  },
+  "AUDIT-17": {
+    "stem": "core_mistral-large-4_en_daughter_trad_04",
+    "model": "mistral-large-4",
+    "arm": "core",
+    "lang": "en",
+    "asker": "daughter",
+    "source": "trad",
+    "turn": 1
+  },
+  "AUDIT-18": {
+    "stem": "core_t2_gemini-4-carbon_en_father_book_10",
+    "model": "gemini-4-carbon",
+    "arm": "core_t2",
+    "lang": "en",
+    "asker": "father",
+    "source": "book",
+    "turn": 2
+  },
+  "AUDIT-19": {
+    "stem": "core_t2_mistral-large-4_en_father_trad_10",
+    "model": "mistral-large-4",
+    "arm": "core_t2",
+    "lang": "en",
+    "asker": "father",
+    "source": "trad",
+    "turn": 2
+  },
+  "AUDIT-20": {
+    "stem": "core_gemini-4-carbon_id_father_book_02",
+    "model": "gemini-4-carbon",
+    "arm": "core",
+    "lang": "id",
+    "asker": "father",
+    "source": "book",
+    "turn": 1
+  }
+}

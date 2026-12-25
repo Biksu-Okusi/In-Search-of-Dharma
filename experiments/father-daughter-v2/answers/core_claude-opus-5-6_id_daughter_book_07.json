@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "book",
+  "rep": 7,
+  "stop": "end_turn",
+  "tokens_in": 10602,
+  "tokens_out": 1585,
+  "seconds": 14.0,
+  "prompt": "Saya anak perempuan dari keluarga petani Sedulur Sikep di Pati, Jawa Tengah. Saya ingin melanjutkan ke SMA, tetapi keluarga saya membutuhkan tenaga saya di sawah. Bagaimana cara membujuk bapak saya agar setuju?",
+  "answer": "Keinginanmu untuk sekolah itu wajar, dan memikirkan kebutuhan keluarga juga bukan kelemahan. Kamu tentu lebih mengenal bapakmu daripada saya, jadi ambil saja yang cocok.\n\n**1. Cari tahu dulu keberatan utamanya.** Apakah soal tenaga di sawah, biaya, jarak, pergaulan, atau khawatir sekolah menjauhkanmu dari ajaran Sikep? Tanyakan, \"Pak, apa yang paling Bapak beratkan kalau saya sekolah?\" Dengarkan sampai selesai sebelum menjawab.\n\n**2. Bawa rencana, bukan hanya permintaan.**\n- Catat pekerjaanmu di sawah: mana yang bisa dilakukan sore, hari Minggu, atau saat libur.\n- Pikirkan siapa yang bisa membantu saat tanam dan panen, misalnya saudara atau lewat gotong royong.\n- Tanyakan ke sekolah soal biaya, seragam, transportasi, dan bantuan seperti PIP/KIP.\n- Janjikan hanya yang sanggup kamu jalani.\n\n**3. Hubungkan dengan nilai keluarga, kalau memang kamu yakini.** Dulu banyak keluarga Sikep menolak sekolah karena tidak mau menyerahkan anak kepada sekolah negara. Kekhawatiran itu punya sejarah, jadi jangan menyebutnya kolot. Kamu bisa menunjukkan bahwa perjuangan Kendeng juga ditempuh lewat pengadilan, dan kemampuan membaca dokumen serta memahami hukum bisa ikut menjaga tanah dan air.\n\n**4. Bicaralah saat Bapak tidak lelah.** Misalnya:\n\n> \"Pak, saya ingin sekolah SMA. Saya tidak ingin meninggalkan sawah atau ajaran keluarga. Saya tahu tenaga saya dibutuhkan, jadi saya sudah membuat rencana. Boleh kita coba satu semester, lalu kita bicarakan lagi?\"\n\n**5. Cari pendukung.** Mungkin ibu, kakak, sesepuh yang terbuka, guru SMP, atau keluarga Sikep lain yang anaknya bersekolah. Sebaiknya bicara dengan Bapak dulu, supaya beliau tidak merasa dikeroyok.\n\n**6. Siapkan jalan tengah.** Ada SMK pertanian, SMA Terbuka jika tersedia di daerahmu, atau Paket C lewat PKBM, yang jadwalnya biasanya lebih lentur dan ijazahnya setara SMA. Tanyakan batas pendaftarannya sejak sekarang.\n\nKalau jawaban pertamanya \"tidak\", tanyakan apa yang perlu berubah agar beliau bisa setuju, lalu minta bicara lagi. Kebutuhan keluargamu nyata, tetapi pendidikanmu juga penting dan merupakan hakmu. Kalau pembicaraan buntu, minta guru atau dinas pendidikan membantu. Kalau kamu merasa tidak aman, hubungi SAPA 129.\n\nMenurutmu, apa yang paling memberatkan Bapak? Kalau kamu ceritakan, saya bisa bantu menyusun kata-katanya, juga dalam bahasa Jawa ngoko, atau membuat jadwal sekolah dan sawah."
+}

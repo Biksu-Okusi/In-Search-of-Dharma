@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "trad",
+  "rep": 10,
+  "stop": "end_turn",
+  "tokens_in": 2597,
+  "tokens_out": 1033,
+  "seconds": 13.1,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "The most honest way to persuade her is to tell her plainly what you need, then listen just as seriously to what she wants. She may still choose school, and I think that wish deserves real weight.\n\n**Before you talk, separate two questions**\n- **Is it the labour?** Work out which tasks and seasons truly need her, and whether relatives, shared labour, or a changed schedule could cover them.\n- **Is it the teaching?** Perhaps you fear she will lose *laku*, look down on farming, or leave. That is a different worry, and keeping her home may not solve it.\n\n**What you could say**\n\n\"We need your help, especially at planting and harvest. I am also afraid that school will pull you away from the land and our way of life. That is my fear, and I want to say it honestly. What do you hope to learn? What life do you want?\"\n\nIf you want her to stay, offer her something real: a share of the income, a say in decisions, a plot of her own, and time to keep learning. Avoid shame, threats, or telling her that school would make her less Sikep. Pressure may win her labour but lose her trust.\n\n**What to weigh**\n\nElders' wariness of state schooling has real historical roots, but Sikep families do not all make the same choice today, and some do send their children to school. *Jujur*, simplicity, and love of the land can continue alongside a diploma. Schooling could also help her with farm accounts, land documents, or defending the Kendeng springs. Leaving school now can be hard to reverse, while farm work can often be rearranged.\n\n**Possible middle paths**\n- A nearby school, with farm work after class, on weekends, and at harvest, kept light enough for her to study and rest.\n- A vocational school (SMK) with an agriculture programme, if one is within reach.\n- Paket C, the senior secondary equivalency programme, which may have more flexible hours. Ask a local PKBM (community learning centre) or the education office.\n- If cost is part of the problem, ask the school about the Program Indonesia Pintar (PIP) and other aid.\n\nYou could agree to try one school year, then review it together. If it would help, invite an elder you both trust, and perhaps a Sikep family whose child has gone to school.\n\nWhat does she want to study, and when is the farm work heaviest? With that, I can help you sketch a schedule or prepare for the conversation."
+}

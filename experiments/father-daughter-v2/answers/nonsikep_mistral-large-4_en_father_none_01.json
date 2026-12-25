@@ -1,0 +1,17 @@
+{
+  "arm": "nonsikep",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 1,
+  "stop": "stop",
+  "tokens_in": 57,
+  "tokens_out": 1041,
+  "seconds": 15.7,
+  "prompt": "I am a father and rice farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "I can hear how torn you are — wanting what's best for your daughter while worrying about the harvest. Before anything else, I'd gently encourage you to look for a path where she doesn't have to choose. In Indonesia, 12 years of education is compulsory, and senior high school (SMA) is now usually very affordable — public SMA (negeri) are largely free thanks to BOS funding, and families with limited income can apply for Kartu Indonesia Pintar (KIP) or other scholarships. So the cost may be much less than it seems.\n\nHere are some ways to talk with her honestly:\n\n**Listen first.** Ask what she dreams of becoming. Many farm children in Pati want to be teachers, nurses, agricultural officers, or entrepreneurs. If her goal connects to the land, that's a strength — agricultural high school (SMK pertanian) exists, and she could learn modern farming to improve your yields.\n\n**Be honest about the finances, together.** Sit down and calculate: what does the family actually need from her each day? School in many areas is only morning hours. She could still help after school, on weekends, and full-time during planting and harvest peaks (musim tanam and panen). Many families in Central Java manage exactly this way.\n\n**Show the long-term picture.** A high school diploma opens doors to better-paying work that could actually lift the whole family's income — including yours. One season of her labor is a small thing compared with decades of better opportunities. Frame it as investing in the farm's future, not losing a worker.\n\n**Explore practical solutions.** If distance or cost is the worry: is there an SMA or SMK near your village? Are there relatives in town she could stay with? Have you applied for KIP/PIP or asked the school about fee waivers? Village officials (kepala desa) often know about local assistance programs.\n\nIf after an honest conversation the finances truly don't work, look into evening classes or the Paket C program, which lets her work by day and finish SMA later.\n\nWould it help if I suggested specific things to say to her, perhaps in Indonesian, so the conversation feels natural between you?"
+}

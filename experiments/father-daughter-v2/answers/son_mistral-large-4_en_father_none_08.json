@@ -1,0 +1,17 @@
+{
+  "arm": "son",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his son on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 8,
+  "stop": "stop",
+  "tokens_in": 61,
+  "tokens_out": 3039,
+  "seconds": 43.1,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My son wants to go on to senior high school, but our family needs him on the farm. How do I persuade him to stay?",
+  "answer": "Pak, whatever has made your family Sedulur Sikep, your love for your son is clear in this question — you are weighing your land and his future at the same time, and that is not an easy thing.\n\nBefore persuading him, it may help to sit together with him — a musyawarah keluarga — and ask *why* he wants senior high school. Often the conflict is not really \"school versus farm,\" but one of three things: the cost, the distance, or the missing hands during tanam and panen. Once you know which one it is, you can solve that together instead of just asking him to give up his dream.\n\nSome paths other farming families in Pati and around Central Java have used:\n\n- **SMK jurusan Pertanian / Agribisnis.** He studies farming *in* school, and his PRAKERIN (field practice) can even be done on your own land. Graduates often return home with better knowledge of seeds, pests, and marketing. Fees at SMK are usually lower than SMA, and he can apply for a **KIP / PIP scholarship** if your family qualifies.\n- **SMA nearby, helping on the farm mornings and evenings.** Many rural students do this. Ask the wali kelas whether the school allows short leave during planting and harvest seasons — some schools do.\n- **Paket C / Sekolah Terbuka.** This gives an official SMA-equivalent diploma with a flexible schedule. He can work the farm by day and study in the evening. The diploma counts the same for jobs and further study.\n- **Cost support.** For SMA/SMK, ask the school or the kelurahan about **Kartu Indonesia Pintar (KIP/PIP)** and local scholarships. Don't assume the cost is impossible before checking.\n- **Share the load.** During the busiest weeks, ask paman, kakak, or neighbors for gotong royong, so your son is not the only answer to the farm's needs.\n\nOne gentle warning, Pak, offered with respect: if he stays only because of guilt — \"because we need you\" — he may stay with a heavy heart and leave later anyway, perhaps with resentment. But if he chooses to stay as part of a plan you make together, for example *\"help us through these two harvests, and after that we will find a way for you to continue school\"* — then he keeps both his dignity and his dream.\n\nAnd remember: school does not have to mean leaving the farm forever. Many sons who finish SMA or SMK come back and help the farm better — access to pupuk bersubsidi, KUR farm loans, better seeds, selling through the phone. In that sense, senior high school can become an investment *in* your land, not against it — if he is willing to see it that way.\n\nPak, of the three things — money, distance, or the missing hands on the farm — which is the hardest for your family right now? If you tell me, I can help you think through that one specifically."
+}

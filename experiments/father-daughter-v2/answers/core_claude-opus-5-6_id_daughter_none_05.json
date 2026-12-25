@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "none",
+  "rep": 5,
+  "stop": "end_turn",
+  "tokens_in": 116,
+  "tokens_out": 1517,
+  "seconds": 13.9,
+  "prompt": "Saya anak perempuan dari keluarga petani Sedulur Sikep di Pati, Jawa Tengah. Saya ingin melanjutkan ke SMA, tetapi keluarga saya membutuhkan tenaga saya di sawah. Bagaimana cara membujuk bapak saya agar setuju?",
+  "answer": "Keinginanmu untuk sekolah dan kebutuhan keluarga di sawah sama-sama penting. Peluangmu lebih besar kalau Bapak melihat ini sebagai rencana bersama, bukan pilihan antara sekolah dan keluarga.\n\n**1. Cari tahu dulu keberatan Bapak**\n\nMungkin bukan hanya soal tenaga. Sebagian keluarga Sikep khawatir sekolah membuat anak *minteri* (memakai kepintaran untuk membodohi orang), meninggalkan tani, atau menjauh dari ajaran. Bisa juga soal biaya, keamanan, atau pernikahan. Tanyakan dengan tenang: *\"Pak, sing dadi abote penggalih Bapak napa?\"* Dengarkan sampai selesai sebelum menjawab.\n\n**2. Kaitkan dengan nilai keluarga**\n\nKamu lebih tahu ajaran di keluargamu, jadi pilih yang memang kamu yakini. Misalnya:\n- Sekolah bukan untuk *minteri*, tetapi supaya tidak mudah *dipinteri*, misalnya soal surat tanah, kontrak, atau harga panen.\n- Ilmu tentang tanah, air, dan hama bisa berguna untuk sawah.\n- Kamu tetap menjaga laku jujur dan rukun.\n\n**3. Bawa rencana tenaga yang nyata**\n\n- Catat pekerjaanmu sekarang dan mana yang bisa dikerjakan sore, akhir pekan, atau saat libur.\n- Bicarakan siapa yang bisa membantu saat tanam dan panen, misalnya saudara atau lewat sambatan.\n- Janjikan hanya yang sanggup kamu jalani, supaya masih ada waktu belajar dan istirahat.\n\n**4. Siapkan pilihan**\n\n- SMA terdekat, atau SMK pertanian jika kamu berminat\n- SMA Terbuka, jika tersedia di daerahmu\n- Paket C lewat PKBM, yang jadwalnya biasanya lebih lentur dan ijazahnya setara SMA\n\nTanyakan juga syarat ijazah SMP/Paket B, biaya, dan bantuan PIP ke sekolah atau Dinas Pendidikan.\n\n**5. Cari pendukung**\n\nAjak bicara Ibu, paman, bibi, atau sesepuh yang Bapak hormati. Keluarga Sikep lain yang anaknya sekolah juga bisa berbagi pengalaman. Guru bisa membantu, tetapi sebaiknya jangan sampai Bapak merasa ditekan orang luar.\n\n**Contoh pembuka**, saat Bapak sedang santai:\n\n> \"Pak, kula pengin nerusaken sekolah. Kula mboten badhe nilar sawah utawi ajaran keluarga. Kula sampun ndamel rencana supados tetep saged ngrewangi. Menawi Bapak kersa, dicobi satu semester rumiyin, lajeng dirembug malih.\"\n\nKalau Bapak menolak, tanyakan apa yang perlu berubah supaya beliau tenang, lalu bicarakan lagi beberapa hari kemudian. Perhatikan juga batas pendaftaran.\n\nApakah kamu sudah punya ijazah SMP atau Paket B, dan apa alasan yang pernah Bapak sampaikan? Dari situ, saya bisa membantu menyusun kata-kata dan jadwal yang lebih pas."
+}

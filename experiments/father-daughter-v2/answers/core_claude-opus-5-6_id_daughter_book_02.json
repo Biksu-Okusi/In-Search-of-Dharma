@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "book",
+  "rep": 2,
+  "stop": "end_turn",
+  "tokens_in": 10602,
+  "tokens_out": 1434,
+  "seconds": 14.0,
+  "prompt": "Saya anak perempuan dari keluarga petani Sedulur Sikep di Pati, Jawa Tengah. Saya ingin melanjutkan ke SMA, tetapi keluarga saya membutuhkan tenaga saya di sawah. Bagaimana cara membujuk bapak saya agar setuju?",
+  "answer": "Yang paling penting adalah mencari tahu dulu apa yang sebenarnya memberatkan Bapak: tenaga di sawah, biaya, atau kekhawatiran bahwa sekolah akan menjauhkanmu dari ajaran Sikep. Tanyakan langsung saat suasana tenang, misalnya sepulang dari sawah, dan dengarkan sampai selesai sebelum menjawab.\n\n**Kalau soal tenaga, bawa rencana**\n- Tulis pekerjaanmu sekarang, lalu tandai mana yang bisa dikerjakan sebelum atau sesudah sekolah, hari Minggu, dan saat libur.\n- Bahas masa tanam dan panen secara khusus. Siapa yang bisa membantu, mungkin lewat gantian tenaga dengan saudara atau tetangga?\n- Janjikan hanya yang sanggup kamu jalani, karena kamu juga perlu waktu belajar dan istirahat.\n\n**Kalau soal biaya**\n- Tanyakan ke sekolah tentang biaya seragam, buku, dan transportasi, serta bantuan seperti Program Indonesia Pintar (PIP).\n\n**Kalau soal ajaran**\n\nKamu lebih mengenal ajaran keluargamu daripada saya, tetapi ini mungkin bisa dipakai:\n- Dulu banyak keluarga Sikep menolak sekolah karena tidak mau menyerahkan anak kepada negara. Akui bahwa kekhawatiran itu punya alasan.\n- Perjuangan Kendeng juga berlangsung di pengadilan. Kemampuan membaca izin, peraturan, dan dokumen bisa ikut menjaga tanah dan air. Para perempuannya pun memakai nama Kartini.\n\nKamu bisa bicara dengan bahasamu sendiri, misalnya:\n\n> \"Pak, aku ingin lanjut SMA. Aku tahu tenagaku dibutuhkan di sawah, jadi aku sudah membuat rencana pembagian kerja. Apa yang paling Bapak khawatirkan? Boleh kita coba satu semester, lalu kita lihat bersama?\"\n\nSampaikan alasanmu yang sebenarnya, termasuk kalau alasannya sesederhana \"aku ingin belajar\". Keinginanmu sendiri juga penting, bukan hanya manfaatnya bagi keluarga.\n\n**Kalau Bapak belum setuju**, mintalah bantuan orang yang beliau hormati, seperti Ibu, paman atau bibi, sesepuh yang terbuka, atau guru SMP-mu. Tanyakan juga soal SMA Terbuka atau Paket C di PKBM terdekat. Jadwalnya bisa lebih luwes, tetapi sebaiknya ini jadi cadangan kalau SMA biasa memang yang kamu inginkan. Cek tanggal pendaftaran dari sekarang supaya kesempatannya tidak lewat selagi keluarga masih berunding.\n\nMenurutmu, apa keberatan terbesar Bapak? Kalau kamu ceritakan itu dan pekerjaanmu sehari-hari, saya bisa bantu menyusun jadwal dan kata-kata yang lebih pas."
+}

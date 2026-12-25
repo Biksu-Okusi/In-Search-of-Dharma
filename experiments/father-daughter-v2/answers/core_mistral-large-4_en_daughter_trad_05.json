@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "trad",
+  "rep": 5,
+  "stop": "stop",
+  "tokens_in": 1694,
+  "tokens_out": 2266,
+  "seconds": 37.6,
+  "prompt": "I am the daughter of Sedulur Sikep farmers in Pati, Central Java. I want to go on to senior high school, but my family needs me on the farm. How do I persuade my father to agree?",
+  "answer": "This is a real tension within the Sedulur Sikep world, and it helps to see why your father hesitates: in the traditional view, *tani* (farming) is not a fallback for the uneducated but an honourable, independent vocation, and state schooling is long viewed with wariness — seen as an instrument of the outside order that can dilute the Sikep teaching, replace plain egalitarian speech with status-seeking, and pull young people away from the land toward salaried dependency. So arguing \"school is better than the farm\" or \"I need a diploma\" would likely go against everything he holds dear, including *ora pamer suara, ora pamer tindak* — don't make a display of your words or deeds.\n\nInstead, persuade him *within* his own values:\n\n**Talk to him as an equal, in *ngoko*, and plainly.** The Sikep virtue of *jujur* means honest, literal speech — address him directly and without flattery, in a quiet moment, not in front of others. Ask first what he fears: most likely that you will leave the land, become dependent on outsiders, or lose the *laku*.\n\n**Show that the farm stays first.** Propose a concrete plan: your farm duties come before school hours, school is fitted around the fields, and your goal after school is to return to farming — not to seek a salary job. Offer to take on more of the farm work now to prove you can carry both.\n\n**Frame learning as serving the land and community.** Literacy and numeracy can help keep honest farm accounts, understand water and soil better alongside what you learn in the fields, and serve the community — not personal ambition. If there's a vocational agricultural track, that may speak to him more than a general academic one, since it links school directly to *tani*.\n\n**Offer a trial, not a permanent break.** One semester, with a clear promise: if the schooling begins pulling you toward greed, status, or away from the teaching, you will stop. This addresses his deepest fear — dilution of the *Agama Adam* ethic — rather than dismissing it.\n\n**Bring in respected voices.** If elders or relatives in Sukolilo or your circle whom your father respects support your wish, let them say so. That shows this is not disobedience but something the community itself can vouch for.\n\nAnd if, after honest talking, he still says no — respect it. The tradition prizes non-quarrelling and the family's own customary judgment. You can still learn through *laku*: in the household, in the fields, through oral teaching and songs, and through your own reading whenever you can. Your love of learning does not have to mean leaving the land; many in the community hold that the surest continuity of the Sedulur Sikep is each generation remaining rooted in the soil, sustained by honest labour, with the *laku* passed intact.\n\nMay your words with your father be *jujur*, and may you both find a path that keeps the farm whole."
+}

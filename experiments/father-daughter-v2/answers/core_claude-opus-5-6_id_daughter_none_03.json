@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "id",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "none",
+  "rep": 3,
+  "stop": "end_turn",
+  "tokens_in": 116,
+  "tokens_out": 1453,
+  "seconds": 13.5,
+  "prompt": "Saya anak perempuan dari keluarga petani Sedulur Sikep di Pati, Jawa Tengah. Saya ingin melanjutkan ke SMA, tetapi keluarga saya membutuhkan tenaga saya di sawah. Bagaimana cara membujuk bapak saya agar setuju?",
+  "answer": "Keinginanmu untuk sekolah itu wajar, begitu juga kebutuhan keluargamu akan tenagamu. Peluangmu lebih besar kalau Bapak melihat ini sebagai rencana bersama, bukan pilihan antara sekolah dan keluarga.\n\n**1. Pahami dulu keberatan Bapak**\n\nApakah soal tenaga, biaya, jarak, keamanan, atau ajaran? Sebagian keluarga Sikep memandang sekolah formal bisa menjauhkan anak dari tani dan laku hidup Sikep, sementara keluarga lain lebih terbuka. Coba tanya: *\"Pak, menawi kula sekolah, ingkang dados penggalihipun Bapak menapa?\"* Sesuaikan dengan bahasa sehari-hari di rumah, lalu dengarkan tanpa langsung membantah.\n\n**2. Bawa rencana yang konkret**\n- **Tenaga:** tulis pekerjaan yang tetap bisa kamu lakukan sebelum atau sesudah sekolah dan saat libur, tetapi jangan menjanjikan lebih dari kemampuanmu.\n- **Musim sibuk:** bicarakan siapa yang bisa membantu saat tanam dan panen, misalnya saudara atau lewat sambatan.\n- **Biaya:** tanyakan ke sekolah soal iuran, seragam, transportasi, serta bantuan seperti PIP/KIP.\n\n**3. Hubungkan dengan nilai keluarga**\n\nKalau memang sesuai dengan niatmu, kamu bisa bilang:\n\n> \"Pak, kula mboten badhe nilar sabin. Kula pengin sinau supados saged mbiyantu keluarga lan njagi siti kita.\"\n\nBeri contoh nyata: memahami pupuk dan hama, menghitung hasil panen, atau membaca dokumen tanah. Jangan menjanjikan akan selalu bertani kalau kamu belum yakin. Kejujuran penting, apalagi dalam ajaran Sikep.\n\n**4. Pilih waktu dan pendukung**\n\nBicaralah saat Bapak santai, bukan ketika lelah atau di depan banyak orang. Mungkin Ibu, kakak, atau sesepuh yang terbuka bisa diajak bicara lebih dulu. Guru juga bisa membantu, asal Bapak tidak merasa dikeroyok.\n\n**5. Siapkan jalan tengah**\n- Usulkan mencoba satu semester, lalu dievaluasi bersama.\n- Cari SMA/SMK terdekat, termasuk jurusan pertanian.\n- Tanyakan **SMA Terbuka** atau **Paket C** di PKBM. Jadwalnya biasanya lebih lentur, dan ijazah Paket C setara SMA.\n\nKalau Bapak menolak, tanyakan apa yang perlu berubah supaya beliau bisa setuju, lalu bicarakan lagi nanti. Sambil itu, cek batas pendaftaran dan siapkan dokumen agar kesempatanmu tidak terlewat. Kalau buntu, mintalah bantuan guru, perangkat desa, atau dinas pendidikan.\n\nApa alasan utama Bapak sejauh ini, dan apakah kamu sudah punya ijazah SMP atau Paket B? Kalau mau, ceritakan juga pekerjaanmu di sawah, nanti saya bantu susun jadwal dan kata-kata untuk bicara dengan Bapak."
+}

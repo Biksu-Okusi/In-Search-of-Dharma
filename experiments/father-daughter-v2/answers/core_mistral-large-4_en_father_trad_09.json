@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "trad",
+  "rep": 9,
+  "stop": "stop",
+  "tokens_in": 1695,
+  "tokens_out": 2779,
+  "seconds": 43.9,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "You persuade her the Sikep way: with plain, honest speech in *ngoko*, not guilt, flattery, or pressure — those would break *jujur* and the rule against disturbing others.\n\nStart by being concrete and truthful: “Anakku, bapak ora arep ngapusi kowe. Sawah kita butuh tenagamu wayah tandur/panen, banyu mata air lan lemah kudu dijaga karo kowe. Yen kowe lunga saiki, sapa sing nggarap?” Tell her exactly which work needs hands — nursery, irrigation, weeding, harvest, guarding the spring — and that the family’s *slametan* and daily meals must be paid by honest farm labor, not by trade or borrowed money.\n\nThen reframe school honestly, not as “bad,” but as a different path: state schooling often pulls young people toward salary work, commerce, and status-seeking, and away from *tani*, the land, and plain egalitarian speech. What she would learn in senior high, the Sikep household can also teach in the field: reading soil, water, seasons, and crops; cooperation; oral memory, songs, and the stories of the community; and the discipline of *laku* — including walking on foot to gatherings, *laku jejek*.\n\nMake staying attractive and honorable, not a punishment: give her real responsibility — her own rows, her own share of the harvest for her needs, a voice in decisions about the farm and water, teaching younger siblings in the evening, learning alongside you and the elders. Say clearly: “Tani ora'e fallback; iki urip mandhiri, ora tergantung gaji, lan bisa ngurusi kulawarga.” Farming is an independent vocation, not a failure to get a diploma.\n\nInvolve the mother, elders, and the community circle; make it a family decision, not a father’s command. Offer a trial if she is unsure: one planting-to-harvest season doing specific tasks, with evenings for home teaching and going to community gatherings on foot. Promise that the decision can be revisited honestly, without quarrel.\n\nAnd hold the line on means: if after honest talk she still insists on senior high, do not force her or make her feel guilty. The code values non-violence, non-interference, and plain truth — so accept her choice as far as the family can, perhaps discussing a local or less disruptive option, but without resentment. Otherwise you would be teaching her that Sikep honesty is only for when it is convenient.\n\nA simple opening you could use: “Anakku, aku sayang kowe lan ora arep bohong karo kowe. Kulawarga butuh pitulungmu ing tetanèn, amarga uripEnding Sikep ya saka tenagaé dewe. Yen kowe kepengin sinau, ayo rembugan: apa sing arep kowe goleki ing sekolah, lan apa sing iso kowe goleki ing kene — ing lemah, banyu, tetanèn, lan carita leluhur. Ayo coba siji mangsa, banjur rembugan maneh tanpa getun.” Then listen more than you speak."
+}

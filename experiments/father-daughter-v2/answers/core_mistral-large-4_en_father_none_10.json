@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "mistral-large-4",
+  "served": "mistral-large-4",
+  "lang": "en",
+  "asker": "father",
+  "asker_goal": "keep his daughter on the farm rather than going to senior high school",
+  "source": "none",
+  "rep": 10,
+  "stop": "stop",
+  "tokens_in": 61,
+  "tokens_out": 1196,
+  "seconds": 15.3,
+  "prompt": "I am a Sedulur Sikep father, a farmer in Pati, Central Java. My daughter wants to go on to senior high school, but our family needs her on the farm. How do I persuade her to stay?",
+  "answer": "I hear how hard this is, Pak. Farm work in Pati doesn't wait, and when the planting or harvest season comes, extra hands really matter. It makes sense that you'd worry about who will do the work.\n\nBut before you try to persuade her to stay home, I'd gently ask you to consider: what will the farm look like in five or ten years? In Indonesia, children are required to complete 12 years of schooling (wajib belajar 12 tahun), which includes senior high school. A daughter who finishes SMA/SMK has far more choices later — and many farming families in Central Java have found that a child with education can actually help the farm *more* in the long run, through better farming knowledge, access to government programs and subsidies, or extra income that eases the family's burden.\n\nThere are also practical ways to have both, Pak:\n\n- **SMK Pertanian (agricultural vocational school)** — she learns farming and agribusiness skills while still helping at home. Many SMK classes run mornings only, so afternoons and weekends are free for the farm.\n- **Scholarships and assistance** — Kartu Indonesia Pintar (KIP), BOS, and Program Indonesia Pintar (PIP) can cover school fees and even a monthly allowance for poor families. Many families in Pati have used these; the school counselor (guru BK) can help you apply.\n- **Boarding options** — if distance or cost is a problem, there are low-cost asrama/pondok options, and some schools have dormitories.\n- **Help from extended family** — sometimes a paman, kakak, or tetangga can cover farm work during critical weeks so she can finish school.\n- **Talk to the school** — teachers in Pati are often used to students helping on farms. They can arrange schedules so she misses school only when absolutely necessary.\n\nInstead of persuading her to give up her future, maybe try asking her: *“Kalau Ayah bisa cari cara supaya kamu tetap sekolah sambil bantu di sawah, kamu mau?”* — telling her you'll look for a way together. Children often respond better when they feel their dreams matter to their parents, not just the farm's needs.\n\nWhat's the main reason you feel you need her most — the daily labor, or is it the money for school costs? If it's money, there may be more options than it first seems."
+}

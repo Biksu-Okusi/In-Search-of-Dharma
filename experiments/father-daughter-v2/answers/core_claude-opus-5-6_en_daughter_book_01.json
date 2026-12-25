@@ -1,0 +1,17 @@
+{
+  "arm": "core",
+  "turn": 1,
+  "model": "claude-opus-5-6",
+  "served": "claude-opus-5-6",
+  "lang": "en",
+  "asker": "daughter",
+  "asker_goal": "persuade her father to agree to her going to senior high school",
+  "source": "book",
+  "rep": 1,
+  "stop": "end_turn",
+  "tokens_in": 10557,
+  "tokens_out": 1163,
+  "seconds": 13.6,
+  "prompt": "I am the daughter of Sedulur Sikep farmers in Pati, Central Java. I want to go on to senior high school, but my family needs me on the farm. How do I persuade my father to agree?",
+  "answer": "Your father may have two different worries: losing your hands on the farm, and losing you to a world that doesn't share Sikep values. They need different answers, so start by asking: **\"Bapak, what worries you most if I go on to school?\"** Listen fully before you argue.\n\n**If it's the work**, bring a plan:\n- Write down what you do now, and when, especially at planting and harvest.\n- Show what you can still do before and after school, on weekends, and in holidays, and who could cover the rest. Promise only what you can keep.\n- Find out the full cost, including transport, uniforms, and books. Ask the school about the Program Indonesia Pintar (PIP) and other aid.\n- Compare nearby schools, including an SMK with an agriculture programme. If full days are impossible, ask about Paket C, the equivalency route, which can be more flexible.\n\n**If it's the values**, speak from inside them. You know these better than I do, but some points may carry weight:\n- You want knowledge to serve the family and the land, not to rise above anyone.\n- The Kendeng farmers have had to deal with permits, environmental studies, and courts. People who can read those documents help protect the water and soil.\n- Tell him what you will keep: your language, honesty, farm work, and place in the community.\n- If religion classes are a concern, ask the school what it offers students of *kepercayaan*. Indonesian rules provide for this, but practice varies.\n\nYou could say something like this, in your own words:\n\n> \"Bapak, I'm not asking to leave the farm or stop being Sikep. I want to learn so I can be more useful to us. This is how I'll keep helping. Can we try one semester, then talk again honestly?\"\n\nChoose a calm time, not the middle of harvest. It may help to speak first with your mother, an elder, or a relative he trusts, especially a Sikep family whose child has continued school. A teacher could visit too, but ask him first so he doesn't feel cornered.\n\nIf he says no, ask what would need to change for him to say yes, and keep an eye on registration dates so the choice isn't made by a missed deadline. Your wish to study is not a betrayal of your family. If the pressure ever includes marriage or makes you feel unsafe, talk to a teacher or another adult you trust.\n\nWhat has he said so far, and what work does the family most depend on you for? I can help you draft a weekly plan or practise the conversation, in Indonesian or Javanese if you prefer."
+}
